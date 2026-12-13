@@ -1,0 +1,11 @@
+# Project card used by the profile README and selected-projects PDF.
+name: TTS Pronunciation Fixes
+title: "TTS Pronunciation Fixes | Spellings that make voice models say words right"
+image: tts-pronunciation-fixes.jpg
+description: >-
+  An early-stage, growing lookup of respellings that make text-to-speech models say
+  troublesome words right: one JSON table per model and voice, with every attempt, the
+  speech recognizers' results and a listener's verdict logged.
+links:
+  - label: Source
+    url: https://github.com/lewismoten/tts-pronunciation-fixes

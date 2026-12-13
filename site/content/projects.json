@@ -385,6 +385,29 @@
       "results": "The source release has no dependencies and ships a CycloneDX software bill of materials, third-party notices, and a security policy. It is source-available under FSL-1.1-Apache-2.0, and each release becomes Apache-2.0 two years after it ships."
     },
     {
+      "slug": "tts-pronunciation-fixes",
+      "title": "TTS Pronunciation Fixes",
+      "subtitle": "Spellings that make voice models say words right",
+      "group": "Applied AI and model engineering",
+      "featured": false,
+      "pitch": "A growing lookup of respellings that make text-to-speech models say troublesome words right, one table per model and voice, with every attempt logged.",
+      "tags": [
+        "Text-to-speech",
+        "Speech recognition",
+        "JSON",
+        "Python"
+      ],
+      "alt": "The repository card: lewismoten/tts-pronunciation-fixes, Respellings that make text-to-speech models say words right: JSON lookup tables per model and voice, with every attempt logged.",
+      "links": {
+        "source": "https://github.com/lewismoten/tts-pronunciation-fixes"
+      },
+      "role": "Author.",
+      "problem": "Some text-to-speech voices say certain words wrong. The fix is to send the voice a different spelling, or to write around the word, and the spelling that works differs from one model and voice to the next.",
+      "built": "A flat JSON table for each model and voice, `lookup/<model>/<voice>.json`, that maps the normal spelling to the spelling to send; `null` means avoid the word. Every attempt is logged in `data/attempts.json`: the spelling, the sentence, the take and its seed, what two Whisper recognizers (base.en and large-v3) heard, and a listener's verdict, with short MP3 samples of the rated takes. A Python script sorts the log, rebuilds the tables and checks them.",
+      "hard": "The recognizers are too forgiving to trust alone: both heard \"corgi\" in a take that clearly said \"Core-G.\" So a spelling goes in the table only after a person hears a take as right.",
+      "results": "Early days. The first entry is corgi on Chatterbox Turbo's default voice: ten spellings, 30 takes, and of the takes a person listened to, only \"corggy\" sounded right. Data is CC BY 4.0."
+    },
+    {
       "slug": "data-over-audio",
       "title": "Data Over Audio",
       "subtitle": "Web Audio API",

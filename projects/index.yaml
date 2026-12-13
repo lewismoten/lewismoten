@@ -11,6 +11,7 @@ profile_groups:
       - crystal-palace
       - palace-9
       - zogograph-client
+      - tts-pronunciation-fixes
   - heading: Embedded systems and hardware
     projects:
       - sandbox-kernel

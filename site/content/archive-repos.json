@@ -2193,5 +2193,18 @@
   "thumb": true,
   "estimate": false,
   "ndesc": false
+ },
+ {
+  "name": "tts-pronunciation-fixes",
+  "description": "Respellings that make text-to-speech models say words right: JSON lookup tables per model and voice, with every attempt logged",
+  "origin": "2026",
+  "last": "2026",
+  "language": "Python",
+  "topics": [],
+  "pages": false,
+  "homepage": "",
+  "thumb": true,
+  "estimate": false,
+  "ndesc": false
  }
 ]

@@ -2206,5 +2206,24 @@
   "thumb": true,
   "estimate": false,
   "ndesc": false
+ },
+ {
+  "name": "avioweave-instrument-panel",
+  "description": "AvioWeave Flight Instrument Panel. Part of the AvioWeave family of browser-based flight simulator peripherals.",
+  "origin": "2026",
+  "last": "2026",
+  "language": "JavaScript",
+  "topics": [
+   "webusb",
+   "webhid",
+   "flight-simulator",
+   "javascript",
+   "cockpit"
+  ],
+  "pages": true,
+  "homepage": "https://lewismoten.github.io/avioweave-instrument-panel/",
+  "thumb": true,
+  "estimate": false,
+  "ndesc": false
  }
 ]

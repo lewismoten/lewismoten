@@ -17,6 +17,9 @@ profile_groups:
       - sandbox-kernel
       - gamemaker-os
       - gamemaker-pocket
+  - heading: Airplane Simulator Devices
+    projects:
+      - avioweave-instrument-panel
   - heading: Browser tools and visualization
     projects:
       - data-over-audio

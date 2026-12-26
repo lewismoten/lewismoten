@@ -1,0 +1,15 @@
+# Project card used by the profile README and selected-projects PDF.
+name: AvioWeave Flight Instrument Panel
+title: "AvioWeave Flight Instrument Panel | A USB cockpit gauge screen driven from the browser"
+image: avioweave-instrument-panel.jpg
+description: >-
+  A zero-dependency JavaScript library that draws on a USB flight instrument panel and
+  reads its buttons and knobs straight from a web page with WebUSB and WebHID, with no
+  driver or desktop software. Part of AvioWeave, browser-based flight simulator peripherals.
+links:
+  - label: Live demo
+    url: https://lewismoten.github.io/avioweave-instrument-panel/
+  - label: Source
+    url: https://github.com/lewismoten/avioweave-instrument-panel
+  - label: Video
+    url: https://youtu.be/faX8tNWZ3VU

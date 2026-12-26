@@ -2,6 +2,7 @@
   "groups": [
     "Applied AI and model engineering",
     "Embedded systems and hardware",
+    "Airplane Simulator Devices",
     "Browser tools and visualization",
     "Second Life",
     "Publishing and interactive experiences",
@@ -406,6 +407,38 @@
       "built": "A flat JSON table for each model and voice, `lookup/<model>/<voice>.json`, that maps the normal spelling to the spelling to send; `null` means avoid the word. Every attempt is logged in `data/attempts.json`: the spelling, the sentence, the take and its seed, what two Whisper recognizers (base.en and large-v3) heard, and a listener's verdict, with short MP3 samples of the rated takes. A Python script sorts the log, rebuilds the tables and checks them.",
       "hard": "The recognizers are too forgiving to trust alone: both heard \"corgi\" in a take that clearly said \"Core-G.\" So a spelling goes in the table only after a person hears a take as right.",
       "results": "Early days. The first entry is corgi on Chatterbox Turbo's default voice: ten spellings, 30 takes, and of the takes a person listened to, only \"corggy\" sounded right. Data is CC BY 4.0."
+    },
+    {
+      "slug": "avioweave-instrument-panel",
+      "title": "AvioWeave Flight Instrument Panel",
+      "subtitle": "A USB cockpit gauge screen driven from the browser",
+      "group": "Airplane Simulator Devices",
+      "featured": false,
+      "pitch": "A zero-dependency JavaScript library that draws on a USB flight instrument panel and reads its buttons and knobs straight from a web page, with no driver or desktop software.",
+      "tags": [
+        "JavaScript",
+        "WebUSB",
+        "WebHID",
+        "Flight simulation",
+        "Hardware"
+      ],
+      "alt": "AvioWeave Flight Instrument Panel: From browser to cockpit. A flight instrument panel showing an attitude indicator, with lit buttons and two knobs.",
+      "links": {
+        "demo": "https://lewismoten.github.io/avioweave-instrument-panel/",
+        "source": "https://github.com/lewismoten/avioweave-instrument-panel",
+        "video": [
+          {
+            "label": "Real Cockpit Gauges, Running in a Web Browser on a Mac",
+            "url": "https://youtu.be/faX8tNWZ3VU"
+          }
+        ]
+      },
+      "role": "Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.",
+      "problem": "My flight instrument panels only worked with the maker's Windows software. The panel itself is simple: a 320 x 240 color screen, six lit buttons, two lit arrow buttons and two knobs, with nothing drawn on board.",
+      "built": "An MIT library using WebUSB for the screen and WebHID for the buttons and knobs. The page draws any canvas onto the panel, sends only changed pictures, and lights the button LEDs. One Connect click sets up a panel. A flyable airplane demo runs on GitHub Pages and works with pretend panels when none is plugged in.",
+      "hard": "Chrome lists every panel's buttons under the same name, with no serial number, in a changing order. So with several panels, each screen shows a big number, you turn a knob until that panel's own screen says TARGET, then press any button. It is tested with up to 18 pretend panels. Everything comes from public documentation and open-source projects, with no reverse engineering.",
+      "results": "Works on macOS in Chrome with two real panels (model J-U0008) at once: custom pictures, all buttons, both knobs and the LEDs. Windows and Linux are not tested on hardware yet.",
+      "made": "I didn't write a line of code. I told an AI agent what didn't look right on the real panels until it did."
     },
     {
       "slug": "data-over-audio",

@@ -2225,5 +2225,24 @@
   "thumb": true,
   "estimate": false,
   "ndesc": false
+ },
+ {
+  "name": "avioweave-multi-panel",
+  "description": "AvioWeave Multi Panel. Part of the AvioWeave family of browser-based flight simulator peripherals.",
+  "origin": "2026",
+  "last": "2026",
+  "language": "JavaScript",
+  "topics": [
+   "autopilot",
+   "cockpit",
+   "flight-simulator",
+   "javascript",
+   "webhid"
+  ],
+  "pages": true,
+  "homepage": "https://lewismoten.github.io/avioweave-multi-panel/",
+  "thumb": true,
+  "estimate": false,
+  "ndesc": false
  }
 ]

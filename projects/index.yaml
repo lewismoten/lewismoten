@@ -20,6 +20,7 @@ profile_groups:
   - heading: Airplane Simulator Devices
     projects:
       - avioweave-instrument-panel
+      - avioweave-multi-panel
   - heading: Browser tools and visualization
     projects:
       - data-over-audio

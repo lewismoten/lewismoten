@@ -536,7 +536,7 @@
       "problem": "My throttle quadrant only worked with the maker's software. It has six levers, an autopilot strip with a selector and knob, gear and flaps levers, a trim wheel, seven toggle switches, and 25 lights: eight autopilot buttons, three gear lights and 14 warning lights.",
       "built": "An MIT library using WebHID, with a Gamepad API fallback. It decodes input from the device's own HID report descriptor instead of guessed bytes, and sets every light with one feature report. The one-screen demo flies a pretend airplane: a clickable picture of the quadrant, an on-screen autopilot display, warning lights with a plain-words reason, and a 3D airplane whose gear, flaps, trim tab and propeller follow the controls.",
       "hard": "The handle buttons depend on which handle sits in which slot, and the sources disagreed on their numbers. Moving one go-around handle from slot to slot on the real quadrant settled it: slots 1 to 5 report #29, #9, #10, #11 and #12, and slot 6 has no contacts. No reverse engineering.",
-      "results": "Tested on model HC003042 with macOS and Chrome: the chooser connects with no driver, all six levers move, the handle buttons work in slots 1 to 5, the autopilot knob clicks register, and all 25 lights and the seven toggle switches respond. Windows and Linux are untested on hardware."
+      "results": "Tested on model HC003042 with macOS and Chrome: the chooser connects with no driver, all six levers move and register past their detents, the handle buttons work in slots 1 to 5, the autopilot knob clicks register, and all 25 lights and the seven toggle switches respond. Windows and Linux are untested on hardware."
     },
     {
       "slug": "data-over-audio",

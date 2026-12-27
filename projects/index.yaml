@@ -24,6 +24,7 @@ profile_groups:
       - avioweave-radio-panel
       - avioweave-switch-panel
       - avioweave-throttle-quadrant
+      - avioweave-power-levers
   - heading: Browser tools and visualization
     projects:
       - data-over-audio

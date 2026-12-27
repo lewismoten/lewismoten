@@ -539,6 +539,30 @@
       "results": "Tested on model HC003042 with macOS and Chrome: the chooser connects with no driver; each lever drives its own pictured lever (forward = 100%) and registers past its detent; handle buttons work in slots 1 to 5; knob clicks register; all 25 lights and the seven switches respond, and switch positions are right on connect. Windows and Linux are untested on hardware."
     },
     {
+      "slug": "avioweave-power-levers",
+      "title": "AvioWeave Power Levers",
+      "subtitle": "A USB engine lever box read from the browser",
+      "group": "Airplane Simulator Devices",
+      "featured": false,
+      "pitch": "A zero-dependency JavaScript library that reads a USB box of three push-pull engine levers, a trim wheel and a flaps switch straight from a web page, with no driver or desktop software.",
+      "tags": [
+        "JavaScript",
+        "WebHID",
+        "Flight simulation",
+        "Hardware"
+      ],
+      "alt": "AvioWeave Power Levers: From browser to cockpit. A black lever box with three push-pull handles in black, blue and red, a white flaps paddle switch and a tall housing for the trim wheel.",
+      "links": {
+        "demo": "https://lewismoten.github.io/avioweave-power-levers/",
+        "source": "https://github.com/lewismoten/avioweave-power-levers"
+      },
+      "role": "Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.",
+      "problem": "A small hand-built lever box has three push-pull handles (black, blue and red; by the usual color code throttle, propeller and mixture, unconfirmed for this unit), a trim wheel and a flaps switch. To the computer it is a plain USB game controller sending numbers.",
+      "built": "An MIT library using WebHID, with a Gamepad API fallback. It reads the layout the device describes and turns reports into lever and flaps events through a mapping table you can edit or teach, with calibration and a flip per control. It only reads; nothing is sent to the device. The demo draws the box and shows every raw report.",
+      "hard": "The board sends a report about every millisecond, even at rest. So the library ignores repeated reports, fires an event only when a value really changes, and the demo redraws at most once per animation frame.",
+      "results": "On the real board, with Chrome on macOS: it is found and read; each handle moves its own lever in the picture, pushing forward reads higher, and each lever's 0% matches its pulled-back stop. The trim wheel reads its full range (slid down = 100%, slid up = 0%); wheel down = nose up by default, and it can be flipped. Flaps up is button 2 and flaps down is button 4. In Lewis's words: \"very responsive, and i can pull multiple levers at the same time.\" Windows and Linux are untested."
+    },
+    {
       "slug": "data-over-audio",
       "title": "Data Over Audio",
       "subtitle": "Web Audio API",

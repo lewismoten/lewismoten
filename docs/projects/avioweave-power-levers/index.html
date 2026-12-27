@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AvioWeave Power Levers: A USB engine lever box read from the browser | Lewis Moten</title>
+<meta name="description" content="A zero-dependency JavaScript library that reads a USB box of three push-pull engine levers, a trim wheel and a flaps switch straight from a web page, with no driver or desktop software.">
+<link rel="canonical" href="https://github.lewismoten.com/projects/avioweave-power-levers/">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Lewis Moten">
+<meta property="og:title" content="AvioWeave Power Levers: A USB engine lever box read from the browser | Lewis Moten">
+<meta property="og:description" content="A zero-dependency JavaScript library that reads a USB box of three push-pull engine levers, a trim wheel and a flaps switch straight from a web page, with no driver or desktop software.">
+<meta property="og:url" content="https://github.lewismoten.com/projects/avioweave-power-levers/">
+<meta property="og:image" content="https://github.lewismoten.com/img/projects/avioweave-power-levers.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AvioWeave Power Levers: A USB engine lever box read from the browser | Lewis Moten">
+<meta name="twitter:description" content="A zero-dependency JavaScript library that reads a USB box of three push-pull engine levers, a trim wheel and a flaps switch straight from a web page, with no driver or desktop software.">
+<meta name="twitter:image" content="https://github.lewismoten.com/img/projects/avioweave-power-levers.jpg">
+<link rel="alternate" type="application/atom+xml" title="Lewis Moten posts" href="../../feed.xml">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<div class="wrap bar">
+<a class="brand" href="../../index.html">Lewis Moten</a>
+<nav aria-label="Main">
+<ul>
+<li><a href="../../index.html">Home</a></li>
+<li><a href="../../projects/index.html" aria-current="page">Projects</a></li>
+<li><a href="../../archive/index.html">Archive</a></li>
+<li><a href="../../posts/index.html">Posts</a></li>
+<li><a href="../../about/index.html">About</a></li>
+</ul>
+</nav>
+<button class="theme" type="button" id="theme" hidden>Theme</button>
+</div>
+</header>
+<main id="main" class="wrap" tabindex="-1">
+<nav aria-label="Breadcrumb" class="crumb"><a href="../../projects/index.html">Projects</a> / Airplane Simulator Devices</nav>
+<article class="project">
+<h1>AvioWeave Power Levers</h1>
+<p class="sub">A USB engine lever box read from the browser</p>
+<img class="hero-img" src="../../img/projects/avioweave-power-levers.jpg" alt="AvioWeave Power Levers: From browser to cockpit. A black lever box with three push-pull handles in black, blue and red, a white flaps paddle switch and a tall housing for the trim wheel." width="640" height="320" decoding="async" fetchpriority="high">
+<p class="lede">A zero-dependency JavaScript library that reads a USB box of three push-pull engine levers, a trim wheel and a flaps switch straight from a web page, with no driver or desktop software.</p>
+<p class="links"><a class="btn" href="https://lewismoten.github.io/avioweave-power-levers/">Live demo</a> <a class="btn" href="https://github.com/lewismoten/avioweave-power-levers">Source</a></p>
+<nav class="toc" aria-label="On this page"><a href="#executive-summary">Executive summary</a> · <a href="#technical-overview">Technical overview</a></nav>
+<section class="part" id="executive-summary"><h2>Executive summary</h2>
+<h3>Why it exists</h3><p>A small hand-built lever box has three push-pull handles (black, blue and red; by the usual color code throttle, propeller and mixture, unconfirmed for this unit), a trim wheel and a flaps switch. To the computer it is a plain USB game controller sending numbers.</p>
+<h3>Outcome</h3><p>On the real board, with Chrome on macOS: it is found and read; each handle moves its own lever in the picture, pushing forward reads higher, and each lever's 0% matches its pulled-back stop. The trim wheel reads its full range (slid down = 100%, slid up = 0%); wheel down = nose up by default, and it can be flipped. Flaps up is button 2 and flaps down is button 4. In Lewis's words: &quot;very responsive, and i can pull multiple levers at the same time.&quot; Windows and Linux are untested.</p>
+<h3>My role</h3><p>Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.</p></section>
+<section class="part" id="technical-overview"><h2>Technical overview</h2>
+<h3>How it works</h3><p>An MIT library using WebHID, with a Gamepad API fallback. It reads the layout the device describes and turns reports into lever and flaps events through a mapping table you can edit or teach, with calibration and a flip per control. It only reads; nothing is sent to the device. The demo draws the box and shows every raw report.</p>
+<h3>Hard parts</h3><p>The board sends a report about every millisecond, even at rest. So the library ignores repeated reports, fires an event only when a value really changes, and the demo redraws at most once per animation frame.</p><h3>Stack</h3>
+<ul class="tags plain-tags"><li>JavaScript</li><li>WebHID</li><li>Flight simulation</li><li>Hardware</li></ul></section>
+
+</article>
+</main>
+<footer class="foot">
+<div class="wrap">
+<p>Written and built by Lewis Moten. Project images are the social previews from each project's repository. <a href="../../feed.xml">Posts feed</a></p>
+</div>
+</footer>
+<script src="../../theme.js" defer></script>
+</body>
+</html>

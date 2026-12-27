@@ -563,6 +563,32 @@
       "results": "On the real board, with Chrome on macOS: it is found and read; each handle moves its own lever in the picture, pushing forward reads higher, and each lever's 0% matches its pulled-back stop. The trim wheel reads its full range (slid down = 100%, slid up = 0%); wheel down = nose up by default, and it can be flipped. Flaps up is button 2 and flaps down is button 4. In Lewis's words: \"very responsive, and i can pull multiple levers at the same time.\" Windows and Linux are untested."
     },
     {
+      "slug": "avioweave-usb-tester",
+      "title": "AvioWeave USB Tester",
+      "subtitle": "A web page for finding out what an unknown USB device says",
+      "group": "Airplane Simulator Devices",
+      "featured": false,
+      "pitch": "A browser workbench for an unknown USB device: it reads how the device describes itself and shows exactly what it sends when you press, turn or move things on it.",
+      "tags": [
+        "JavaScript",
+        "WebHID",
+        "WebUSB",
+        "Gamepad API",
+        "Web Serial",
+        "Hardware"
+      ],
+      "alt": "AvioWeave USB Tester: From browser to cockpit. A USB plug in front of a browser window with WebHID, WebUSB, Gamepad and Web Serial tabs over a grid of hex bytes.",
+      "links": {
+        "demo": "https://lewismoten.github.io/avioweave-usb-tester/",
+        "source": "https://github.com/lewismoten/avioweave-usb-tester"
+      },
+      "role": "Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers; this is the workbench the rest are built on.",
+      "problem": "Before a library can read a flight simulator device, someone has to learn what the device is and what its bytes mean. Without public documentation that usually takes desktop tools and guesswork.",
+      "built": "One page with four tabs, one per way a web page can reach USB hardware: WebHID, WebUSB, Gamepad and Web Serial. The WebHID tab reads the device's own report description and shows each raw report with changed bytes highlighted, the decoded fields and a bit view. A session log and Copy report gather everything as plain text. Pretend devices let anyone try it without hardware. Plain JavaScript, no dependencies, no build step.",
+      "hard": "The lever box sends a report about every millisecond, even at rest, which buried the log. I asked for an \"Only list changed fields\" option that skips reports that change nothing; it shipped in version 0.1.1.",
+      "results": "On macOS with Chrome, used on an unknown lever box: it showed up as \"FlightSimStuff Controller\", and its description was read as buttons plus five 16-bit axes from 0 to 1023. Moving each control showed which bytes each lever, the trim wheel and the flaps switch change. That mapping became the AvioWeave Power Levers library. The WebUSB, Gamepad and Web Serial tabs are not yet tested on real hardware."
+    },
+    {
       "slug": "data-over-audio",
       "title": "Data Over Audio",
       "subtitle": "Web Audio API",

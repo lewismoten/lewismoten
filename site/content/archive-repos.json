@@ -2320,5 +2320,25 @@
   "thumb": true,
   "estimate": false,
   "ndesc": false
+ },
+ {
+  "name": "avioweave-usb-tester",
+  "description": "AvioWeave USB Tester. Part of the AvioWeave family of browser-based flight simulator peripherals.",
+  "origin": "2026",
+  "last": "2026",
+  "language": "JavaScript",
+  "topics": [
+   "debugging",
+   "gamepad",
+   "javascript",
+   "usb",
+   "webhid",
+   "webusb"
+  ],
+  "pages": true,
+  "homepage": "https://lewismoten.github.io/avioweave-usb-tester/",
+  "thumb": true,
+  "estimate": false,
+  "ndesc": false
  }
 ]

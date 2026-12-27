@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AvioWeave USB Tester: A web page for finding out what an unknown USB device says | Lewis Moten</title>
+<meta name="description" content="A browser workbench for an unknown USB device: it reads how the device describes itself and shows exactly what it sends when you press, turn or move things on it.">
+<link rel="canonical" href="https://github.lewismoten.com/projects/avioweave-usb-tester/">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Lewis Moten">
+<meta property="og:title" content="AvioWeave USB Tester: A web page for finding out what an unknown USB device says | Lewis Moten">
+<meta property="og:description" content="A browser workbench for an unknown USB device: it reads how the device describes itself and shows exactly what it sends when you press, turn or move things on it.">
+<meta property="og:url" content="https://github.lewismoten.com/projects/avioweave-usb-tester/">
+<meta property="og:image" content="https://github.lewismoten.com/img/projects/avioweave-usb-tester.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AvioWeave USB Tester: A web page for finding out what an unknown USB device says | Lewis Moten">
+<meta name="twitter:description" content="A browser workbench for an unknown USB device: it reads how the device describes itself and shows exactly what it sends when you press, turn or move things on it.">
+<meta name="twitter:image" content="https://github.lewismoten.com/img/projects/avioweave-usb-tester.jpg">
+<link rel="alternate" type="application/atom+xml" title="Lewis Moten posts" href="../../feed.xml">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<div class="wrap bar">
+<a class="brand" href="../../index.html">Lewis Moten</a>
+<nav aria-label="Main">
+<ul>
+<li><a href="../../index.html">Home</a></li>
+<li><a href="../../projects/index.html" aria-current="page">Projects</a></li>
+<li><a href="../../archive/index.html">Archive</a></li>
+<li><a href="../../posts/index.html">Posts</a></li>
+<li><a href="../../about/index.html">About</a></li>
+</ul>
+</nav>
+<button class="theme" type="button" id="theme" hidden>Theme</button>
+</div>
+</header>
+<main id="main" class="wrap" tabindex="-1">
+<nav aria-label="Breadcrumb" class="crumb"><a href="../../projects/index.html">Projects</a> / Airplane Simulator Devices</nav>
+<article class="project">
+<h1>AvioWeave USB Tester</h1>
+<p class="sub">A web page for finding out what an unknown USB device says</p>
+<img class="hero-img" src="../../img/projects/avioweave-usb-tester.jpg" alt="AvioWeave USB Tester: From browser to cockpit. A USB plug in front of a browser window with WebHID, WebUSB, Gamepad and Web Serial tabs over a grid of hex bytes." width="640" height="320" decoding="async" fetchpriority="high">
+<p class="lede">A browser workbench for an unknown USB device: it reads how the device describes itself and shows exactly what it sends when you press, turn or move things on it.</p>
+<p class="links"><a class="btn" href="https://lewismoten.github.io/avioweave-usb-tester/">Live demo</a> <a class="btn" href="https://github.com/lewismoten/avioweave-usb-tester">Source</a></p>
+<nav class="toc" aria-label="On this page"><a href="#executive-summary">Executive summary</a> · <a href="#technical-overview">Technical overview</a></nav>
+<section class="part" id="executive-summary"><h2>Executive summary</h2>
+<h3>Why it exists</h3><p>Before a library can read a flight simulator device, someone has to learn what the device is and what its bytes mean. Without public documentation that usually takes desktop tools and guesswork.</p>
+<h3>Outcome</h3><p>On macOS with Chrome, used on an unknown lever box: it showed up as &quot;FlightSimStuff Controller&quot;, and its description was read as buttons plus five 16-bit axes from 0 to 1023. Moving each control showed which bytes each lever, the trim wheel and the flaps switch change. That mapping became the AvioWeave Power Levers library. The WebUSB, Gamepad and Web Serial tabs are not yet tested on real hardware.</p>
+<h3>My role</h3><p>Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers; this is the workbench the rest are built on.</p></section>
+<section class="part" id="technical-overview"><h2>Technical overview</h2>
+<h3>How it works</h3><p>One page with four tabs, one per way a web page can reach USB hardware: WebHID, WebUSB, Gamepad and Web Serial. The WebHID tab reads the device's own report description and shows each raw report with changed bytes highlighted, the decoded fields and a bit view. A session log and Copy report gather everything as plain text. Pretend devices let anyone try it without hardware. Plain JavaScript, no dependencies, no build step.</p>
+<h3>Hard parts</h3><p>The lever box sends a report about every millisecond, even at rest, which buried the log. I asked for an &quot;Only list changed fields&quot; option that skips reports that change nothing; it shipped in version 0.1.1.</p><h3>Stack</h3>
+<ul class="tags plain-tags"><li>JavaScript</li><li>WebHID</li><li>WebUSB</li><li>Gamepad API</li><li>Web Serial</li><li>Hardware</li></ul></section>
+
+</article>
+</main>
+<footer class="foot">
+<div class="wrap">
+<p>Written and built by Lewis Moten. Project images are the social previews from each project's repository. <a href="../../feed.xml">Posts feed</a></p>
+</div>
+</footer>
+<script src="../../theme.js" defer></script>
+</body>
+</html>

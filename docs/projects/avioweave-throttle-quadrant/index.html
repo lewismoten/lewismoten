@@ -50,11 +50,11 @@
 <nav class="toc" aria-label="On this page"><a href="#executive-summary">Executive summary</a> · <a href="#technical-overview">Technical overview</a></nav>
 <section class="part" id="executive-summary"><h2>Executive summary</h2>
 <h3>Why it exists</h3><p>My throttle quadrant only worked with the maker's software. It has six levers, an autopilot strip with a selector and knob, gear and flaps levers, a trim wheel, seven toggle switches, and 25 lights: eight autopilot buttons, three gear lights and 14 warning lights.</p>
-<h3>Outcome</h3><p>Tested on model HC003042 with macOS and Chrome: the chooser connects with no driver, all six levers move and register past their detents, the handle buttons work in slots 1 to 5, the autopilot knob clicks register, and all 25 lights and the seven toggle switches respond. Windows and Linux are untested on hardware.</p>
+<h3>Outcome</h3><p>Tested on model HC003042 with macOS and Chrome: the chooser connects with no driver; each lever drives its own pictured lever (forward = 100%) and registers past its detent; handle buttons work in slots 1 to 5; knob clicks register; all 25 lights and the seven switches respond, and switch positions are right on connect. Windows and Linux are untested on hardware.</p>
 <h3>My role</h3><p>Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.</p></section>
 <section class="part" id="technical-overview"><h2>Technical overview</h2>
 <h3>How it works</h3><p>An MIT library using WebHID, with a Gamepad API fallback. It decodes input from the device's own HID report descriptor instead of guessed bytes, and sets every light with one feature report. The one-screen demo flies a pretend airplane: a clickable picture of the quadrant, an on-screen autopilot display, warning lights with a plain-words reason, and a 3D airplane whose gear, flaps, trim tab and propeller follow the controls.</p>
-<h3>Hard parts</h3><p>The handle buttons depend on which handle sits in which slot, and the sources disagreed on their numbers. Moving one go-around handle from slot to slot on the real quadrant settled it: slots 1 to 5 report #29, #9, #10, #11 and #12, and slot 6 has no contacts. No reverse engineering.</p><h3>Stack</h3>
+<h3>Hard parts</h3><p>Handle buttons depend on which handle sits in which slot, and the sources disagreed. Moving one go-around handle slot to slot settled it: slots 1 to 5 report #29, #9, #10, #11 and #12; slot 6 has no contacts. Bridging the third contact in slots 2 to 4 gave #29, #30 and #48. No reverse engineering.</p><h3>Stack</h3>
 <ul class="tags plain-tags"><li>JavaScript</li><li>WebHID</li><li>Flight simulation</li><li>Hardware</li><li>three.js</li></ul></section>
 
 </article>

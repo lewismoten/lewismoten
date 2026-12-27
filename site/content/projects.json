@@ -489,6 +489,31 @@
       "results": "Works on macOS in Chrome with a real panel: both selectors, both knobs, the swap buttons, all four windows with decimal points and dashes, and the selectors read on connect. Windows and Linux are not tested on hardware yet."
     },
     {
+      "slug": "avioweave-switch-panel",
+      "title": "AvioWeave Switch Panel",
+      "subtitle": "A USB switch panel read and lit from the browser",
+      "group": "Airplane Simulator Devices",
+      "featured": false,
+      "pitch": "A zero-dependency JavaScript library that reads a USB flight simulator switch panel's 13 switches, magneto knob and gear lever and sets its three landing gear lights straight from a web page, with no driver or desktop software.",
+      "tags": [
+        "JavaScript",
+        "WebHID",
+        "Flight simulation",
+        "Hardware",
+        "three.js"
+      ],
+      "alt": "AvioWeave Switch Panel: From browser to cockpit. A switch panel with a magneto knob marked OFF, R, L, BOTH and START, red BAT and ALT switches among 13 toggle switches, three green landing gear lights in a triangle and a gear lever between GEAR UP and GEAR DOWN.",
+      "links": {
+        "demo": "https://lewismoten.github.io/avioweave-switch-panel/",
+        "source": "https://github.com/lewismoten/avioweave-switch-panel"
+      },
+      "role": "Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.",
+      "problem": "My switch panel only worked with the maker's software. It has 13 switches (battery, alternator, avionics, fuel pump, de-ice, pitot heat, cowl flaps and panel, beacon, nav, strobe, taxi and landing lights), a magneto and starter knob, a gear lever and three gear lights that show red, green, yellow (both) or off.",
+      "built": "An MIT library using WebHID: events report every switch, the knob and the lever, and the page sets each gear light. The demo's 3D airplane follows the switches: the gear retracts into the wing, PANEL and AVIONICS light the cabin, TAXI and LANDING cast beams and the cowl flaps open. A small BAT, ALT and FUEL PUMP gauge dashboard and a plain-words magneto explanation sit beside it.",
+      "hard": "On macOS Chrome through a USB-C hub, reading the panel's feature report back wedged every later light write until a replug. So the library never reads it by itself, sends one 1-byte feature write at a time, and the demo offers a **Reconnect** button.",
+      "results": "On a real panel (macOS, Chrome, USB-C hub): the switches move the picture, the magneto positions read correctly after an L/R fix, and the gear lights go green at connect, red while moving, off when up and green when down. Writing `07` turns all three green; N green plus N red shows yellow. The lights are very bright. Windows and Linux are untested on hardware."
+    },
+    {
       "slug": "data-over-audio",
       "title": "Data Over Audio",
       "subtitle": "Web Audio API",

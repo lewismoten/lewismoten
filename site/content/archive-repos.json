@@ -2263,5 +2263,24 @@
   "thumb": true,
   "estimate": false,
   "ndesc": false
+ },
+ {
+  "name": "avioweave-switch-panel",
+  "description": "AvioWeave Switch Panel. Part of the AvioWeave family of browser-based flight simulator peripherals.",
+  "origin": "2026",
+  "last": "2026",
+  "language": "JavaScript",
+  "topics": [
+   "cockpit",
+   "flight-simulator",
+   "javascript",
+   "landing-gear",
+   "webhid"
+  ],
+  "pages": true,
+  "homepage": "https://lewismoten.github.io/avioweave-switch-panel/",
+  "thumb": true,
+  "estimate": false,
+  "ndesc": false
  }
 ]

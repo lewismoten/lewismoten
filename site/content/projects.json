@@ -465,6 +465,30 @@
       "results": "Works on macOS in Chrome with a real panel: the selector, knob, all eight buttons, the switch, lever and trim wheel, the button lights, the digits, and the selector read on connect and again after reconnecting. Windows and Linux are not tested on hardware yet."
     },
     {
+      "slug": "avioweave-radio-panel",
+      "title": "AvioWeave Radio Panel",
+      "subtitle": "A USB radio panel read and lit from the browser",
+      "group": "Airplane Simulator Devices",
+      "featured": false,
+      "pitch": "A zero-dependency JavaScript library that reads a USB flight simulator radio panel's two mode selectors, two double tuning knobs and swap buttons, and sets its four windows of red digits straight from a web page, with no driver or desktop software.",
+      "tags": [
+        "JavaScript",
+        "WebHID",
+        "Flight simulation",
+        "Hardware"
+      ],
+      "alt": "AvioWeave Radio Panel: From browser to cockpit. A two-row radio panel showing 118.50 and 124.75 on top and 110.30 and 113.90 below in red digits, with a mode selector for COM1 to XPDR on each row, swap buttons and tuning knobs.",
+      "links": {
+        "demo": "https://lewismoten.github.io/avioweave-radio-panel/",
+        "source": "https://github.com/lewismoten/avioweave-radio-panel"
+      },
+      "role": "Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.",
+      "problem": "My radio panel only worked with the maker's software. It has two rows, each with a seven-position selector (COM1, COM2, NAV1, NAV2, ADF, DME, XPDR), a double knob, a swap button and two five-digit windows, but it knows nothing about radios: it only reports clicks.",
+      "built": "An MIT library using WebHID: one Connect click opens a complete panel, events report every selector, knob click and button, and the page sets all four windows including decimal points. A pretend radio stack demo runs on GitHub Pages using real aviation bands, with a clickable picture of the panel, a guide showing which window each knob changes, and a Display lab for sending raw bytes to a real panel.",
+      "hard": "The public notes disagreed on details and none printed the panel's report descriptor, so I tested on the real panel with the Display lab: only the low hex digit of each byte shows, D adds the decimal point and E makes a dash in every window, and the panel's own descriptor shows 14 extra output bits that do nothing visible. Asking it for its feature report returns the selector positions, so the page knows both selectors before anything is touched. No reverse engineering.",
+      "results": "Works on macOS in Chrome with a real panel: both selectors, both knobs, the swap buttons, all four windows with decimal points and dashes, and the selectors read on connect. Windows and Linux are not tested on hardware yet."
+    },
+    {
       "slug": "data-over-audio",
       "title": "Data Over Audio",
       "subtitle": "Web Audio API",

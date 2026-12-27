@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AvioWeave Radio Panel: A USB radio panel read and lit from the browser | Lewis Moten</title>
+<meta name="description" content="A zero-dependency JavaScript library that reads a USB flight simulator radio panel's two mode selectors, two double tuning knobs and swap buttons, and sets its four windows of red digits straight from a web page, with no driver or desktop software.">
+<link rel="canonical" href="https://github.lewismoten.com/projects/avioweave-radio-panel/">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Lewis Moten">
+<meta property="og:title" content="AvioWeave Radio Panel: A USB radio panel read and lit from the browser | Lewis Moten">
+<meta property="og:description" content="A zero-dependency JavaScript library that reads a USB flight simulator radio panel's two mode selectors, two double tuning knobs and swap buttons, and sets its four windows of red digits straight from a web page, with no driver or desktop software.">
+<meta property="og:url" content="https://github.lewismoten.com/projects/avioweave-radio-panel/">
+<meta property="og:image" content="https://github.lewismoten.com/img/projects/avioweave-radio-panel.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AvioWeave Radio Panel: A USB radio panel read and lit from the browser | Lewis Moten">
+<meta name="twitter:description" content="A zero-dependency JavaScript library that reads a USB flight simulator radio panel's two mode selectors, two double tuning knobs and swap buttons, and sets its four windows of red digits straight from a web page, with no driver or desktop software.">
+<meta name="twitter:image" content="https://github.lewismoten.com/img/projects/avioweave-radio-panel.jpg">
+<link rel="alternate" type="application/atom+xml" title="Lewis Moten posts" href="../../feed.xml">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<div class="wrap bar">
+<a class="brand" href="../../index.html">Lewis Moten</a>
+<nav aria-label="Main">
+<ul>
+<li><a href="../../index.html">Home</a></li>
+<li><a href="../../projects/index.html" aria-current="page">Projects</a></li>
+<li><a href="../../archive/index.html">Archive</a></li>
+<li><a href="../../posts/index.html">Posts</a></li>
+<li><a href="../../about/index.html">About</a></li>
+</ul>
+</nav>
+<button class="theme" type="button" id="theme" hidden>Theme</button>
+</div>
+</header>
+<main id="main" class="wrap" tabindex="-1">
+<nav aria-label="Breadcrumb" class="crumb"><a href="../../projects/index.html">Projects</a> / Airplane Simulator Devices</nav>
+<article class="project">
+<h1>AvioWeave Radio Panel</h1>
+<p class="sub">A USB radio panel read and lit from the browser</p>
+<img class="hero-img" src="../../img/projects/avioweave-radio-panel.jpg" alt="AvioWeave Radio Panel: From browser to cockpit. A two-row radio panel showing 118.50 and 124.75 on top and 110.30 and 113.90 below in red digits, with a mode selector for COM1 to XPDR on each row, swap buttons and tuning knobs." width="640" height="320" decoding="async" fetchpriority="high">
+<p class="lede">A zero-dependency JavaScript library that reads a USB flight simulator radio panel's two mode selectors, two double tuning knobs and swap buttons, and sets its four windows of red digits straight from a web page, with no driver or desktop software.</p>
+<p class="links"><a class="btn" href="https://lewismoten.github.io/avioweave-radio-panel/">Live demo</a> <a class="btn" href="https://github.com/lewismoten/avioweave-radio-panel">Source</a></p>
+<nav class="toc" aria-label="On this page"><a href="#executive-summary">Executive summary</a> · <a href="#technical-overview">Technical overview</a></nav>
+<section class="part" id="executive-summary"><h2>Executive summary</h2>
+<h3>Why it exists</h3><p>My radio panel only worked with the maker's software. It has two rows, each with a seven-position selector (COM1, COM2, NAV1, NAV2, ADF, DME, XPDR), a double knob, a swap button and two five-digit windows, but it knows nothing about radios: it only reports clicks.</p>
+<h3>Outcome</h3><p>Works on macOS in Chrome with a real panel: both selectors, both knobs, the swap buttons, all four windows with decimal points and dashes, and the selectors read on connect. Windows and Linux are not tested on hardware yet.</p>
+<h3>My role</h3><p>Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.</p></section>
+<section class="part" id="technical-overview"><h2>Technical overview</h2>
+<h3>How it works</h3><p>An MIT library using WebHID: one Connect click opens a complete panel, events report every selector, knob click and button, and the page sets all four windows including decimal points. A pretend radio stack demo runs on GitHub Pages using real aviation bands, with a clickable picture of the panel, a guide showing which window each knob changes, and a Display lab for sending raw bytes to a real panel.</p>
+<h3>Hard parts</h3><p>The public notes disagreed on details and none printed the panel's report descriptor, so I tested on the real panel with the Display lab: only the low hex digit of each byte shows, D adds the decimal point and E makes a dash in every window, and the panel's own descriptor shows 14 extra output bits that do nothing visible. Asking it for its feature report returns the selector positions, so the page knows both selectors before anything is touched. No reverse engineering.</p><h3>Stack</h3>
+<ul class="tags plain-tags"><li>JavaScript</li><li>WebHID</li><li>Flight simulation</li><li>Hardware</li></ul></section>
+
+</article>
+</main>
+<footer class="foot">
+<div class="wrap">
+<p>Written and built by Lewis Moten. Project images are the social previews from each project's repository. <a href="../../feed.xml">Posts feed</a></p>
+</div>
+</footer>
+<script src="../../theme.js" defer></script>
+</body>
+</html>

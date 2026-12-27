@@ -2244,5 +2244,24 @@
   "thumb": true,
   "estimate": false,
   "ndesc": false
+ },
+ {
+  "name": "avioweave-radio-panel",
+  "description": "AvioWeave Radio Panel. Part of the AvioWeave family of browser-based flight simulator peripherals.",
+  "origin": "2026",
+  "last": "2026",
+  "language": "JavaScript",
+  "topics": [
+   "cockpit",
+   "flight-simulator",
+   "javascript",
+   "radio",
+   "webhid"
+  ],
+  "pages": true,
+  "homepage": "https://lewismoten.github.io/avioweave-radio-panel/",
+  "thumb": true,
+  "estimate": false,
+  "ndesc": false
  }
 ]

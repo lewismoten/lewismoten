@@ -21,6 +21,7 @@ profile_groups:
     projects:
       - avioweave-instrument-panel
       - avioweave-multi-panel
+      - avioweave-radio-panel
   - heading: Browser tools and visualization
     projects:
       - data-over-audio

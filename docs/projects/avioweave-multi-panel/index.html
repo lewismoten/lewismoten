@@ -50,7 +50,7 @@
 <nav class="toc" aria-label="On this page"><a href="#executive-summary">Executive summary</a> · <a href="#technical-overview">Technical overview</a></nav>
 <section class="part" id="executive-summary"><h2>Executive summary</h2>
 <h3>Why it exists</h3><p>My autopilot multi panel only worked with the maker's software. The panel itself is simple: a five-position mode dial, a knob, eight lit buttons, an auto throttle switch, a flaps lever, a trim wheel, and two rows of red digits. It knows nothing about autopilots.</p>
-<h3>Outcome</h3><p>Works on macOS in Chrome with a real panel: the digits, the display rules found with the Display lab, and the selector read on connect and again after reconnecting. Windows and Linux are not tested on hardware yet.</p>
+<h3>Outcome</h3><p>Works on macOS in Chrome with a real panel: the selector, knob, all eight buttons, the switch, lever and trim wheel, the button lights, the digits, and the selector read on connect and again after reconnecting. Windows and Linux are not tested on hardware yet.</p>
 <h3>My role</h3><p>Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.</p></section>
 <section class="part" id="technical-overview"><h2>Technical overview</h2>
 <h3>How it works</h3><p>An MIT library using WebHID: one Connect click opens a complete panel, events report every control, and the page sets the digits and button lights. A pretend autopilot demo runs on GitHub Pages, with a clickable picture of the panel when none is plugged in, and a Display lab for sending any raw bytes to a real panel.</p>

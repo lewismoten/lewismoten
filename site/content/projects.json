@@ -462,7 +462,7 @@
       "problem": "My autopilot multi panel only worked with the maker's software. The panel itself is simple: a five-position mode dial, a knob, eight lit buttons, an auto throttle switch, a flaps lever, a trim wheel, and two rows of red digits. It knows nothing about autopilots.",
       "built": "An MIT library using WebHID: one Connect click opens a complete panel, events report every control, and the page sets the digits and button lights. A pretend autopilot demo runs on GitHub Pages, with a clickable picture of the panel when none is plugged in, and a Display lab for sending any raw bytes to a real panel.",
       "hard": "The public notes disagreed on details, so I tested on the real panel with the Display lab: only the last hex digit of each byte counts, the minus sign works on the bottom row only, and the ALT/VS letters can be switched off but not chosen. Reading the panel's own report descriptor showed there is no hidden mode, and asking it for its feature report returns the dial position, so the page knows the selector before anything is touched. No reverse engineering.",
-      "results": "Works on macOS in Chrome with a real panel: the digits, the display rules found with the Display lab, and the selector read on connect and again after reconnecting. Windows and Linux are not tested on hardware yet."
+      "results": "Works on macOS in Chrome with a real panel: the selector, knob, all eight buttons, the switch, lever and trim wheel, the button lights, the digits, and the selector read on connect and again after reconnecting. Windows and Linux are not tested on hardware yet."
     },
     {
       "slug": "data-over-audio",

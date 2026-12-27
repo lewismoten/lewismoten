@@ -23,6 +23,7 @@ profile_groups:
       - avioweave-multi-panel
       - avioweave-radio-panel
       - avioweave-switch-panel
+      - avioweave-throttle-quadrant
   - heading: Browser tools and visualization
     projects:
       - data-over-audio

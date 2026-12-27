@@ -514,6 +514,31 @@
       "results": "On a real panel (macOS, Chrome, USB-C hub): switches move the picture, the magneto positions read correctly after an L/R fix, and the gear lights go green at connect, red while moving, off when up and green when down. Writing `07` turns all three green; N green plus N red shows yellow. Identify blinks the nose light yellow for about 3 seconds to tell panels apart. The lights are very bright. Windows and Linux are untested on hardware."
     },
     {
+      "slug": "avioweave-throttle-quadrant",
+      "title": "AvioWeave Throttle Quadrant",
+      "subtitle": "A USB throttle quadrant read and lit from the browser",
+      "group": "Airplane Simulator Devices",
+      "featured": false,
+      "pitch": "A zero-dependency JavaScript library that reads a USB flight simulator throttle quadrant's six levers, autopilot controls, gear and flaps levers, trim wheel and seven switches, and sets its autopilot, gear and warning lights straight from a web page, with no driver or desktop software.",
+      "tags": [
+        "JavaScript",
+        "WebHID",
+        "Flight simulation",
+        "Hardware",
+        "three.js"
+      ],
+      "alt": "AvioWeave Throttle Quadrant: From browser to cockpit. A throttle quadrant with six levers in black, blue and red, a row of autopilot buttons between two knobs, three green gear lights in a triangle, a gear lever and a trim wheel.",
+      "links": {
+        "demo": "https://lewismoten.github.io/avioweave-throttle-quadrant/",
+        "source": "https://github.com/lewismoten/avioweave-throttle-quadrant"
+      },
+      "role": "Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.",
+      "problem": "My throttle quadrant only worked with the maker's software. It has six levers, an autopilot strip with a selector and knob, gear and flaps levers, a trim wheel, seven toggle switches, and 25 lights: eight autopilot buttons, three gear lights and 14 warning lights.",
+      "built": "An MIT library using WebHID, with a Gamepad API fallback. It decodes input from the device's own HID report descriptor instead of guessed bytes, and sets every light with one feature report. The one-screen demo flies a pretend airplane: a clickable picture of the quadrant, an on-screen autopilot display, warning lights with a plain-words reason, and a 3D airplane whose gear, flaps, trim tab and propeller follow the controls.",
+      "hard": "The handle buttons depend on which handle sits in which slot, and the sources disagreed on their numbers. Moving one go-around handle from slot to slot on the real quadrant settled it: slots 1 to 5 report #29, #9, #10, #11 and #12, and slot 6 has no contacts. No reverse engineering.",
+      "results": "Tested on model HC003042 with macOS and Chrome: the chooser connects with no driver, all six levers move, the handle buttons work in slots 1 to 5, the autopilot knob clicks register, and all 25 lights and the seven toggle switches respond. Windows and Linux are untested on hardware."
+    },
+    {
       "slug": "data-over-audio",
       "title": "Data Over Audio",
       "subtitle": "Web Audio API",

@@ -2282,5 +2282,24 @@
   "thumb": true,
   "estimate": false,
   "ndesc": false
+ },
+ {
+  "name": "avioweave-throttle-quadrant",
+  "description": "AvioWeave Throttle Quadrant. Part of the AvioWeave family of browser-based flight simulator peripherals.",
+  "origin": "2026",
+  "last": "2026",
+  "language": "JavaScript",
+  "topics": [
+   "cockpit",
+   "flight-simulator",
+   "javascript",
+   "throttle",
+   "webhid"
+  ],
+  "pages": true,
+  "homepage": "https://lewismoten.github.io/avioweave-throttle-quadrant/",
+  "thumb": true,
+  "estimate": false,
+  "ndesc": false
  }
 ]

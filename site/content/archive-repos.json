@@ -2504,5 +2504,27 @@
   "thumb": true,
   "estimate": false,
   "ndesc": false
+ },
+ {
+  "name": "avioweave-ground-school",
+  "description": "AvioWeave Ground School: free, interactive study for student pilots in the browser. The radio alphabet by ear and the six flight instruments now, with charts, airspace, VOR and more courses on the way.",
+  "origin": "2026",
+  "last": "2026",
+  "language": "JavaScript",
+  "topics": [
+   "aviation",
+   "avioweave",
+   "flight-training",
+   "javascript",
+   "phonetic-alphabet",
+   "spaced-repetition",
+   "text-to-speech",
+   "web-audio"
+  ],
+  "pages": true,
+  "homepage": "https://lewismoten.github.io/avioweave-ground-school/",
+  "thumb": true,
+  "estimate": false,
+  "ndesc": false
  }
 ]

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AvioWeave Liveries: A paint factory of recolorable aircraft designs for five vehicle types | Lewis Moten</title>
+<meta name="description" content="90 aircraft paint designs as three-color masks for airplane, helicopter, paraglider, hot-air balloon and blimp, with a gallery to pick, recolor and preview them in 3D.">
+<link rel="canonical" href="https://github.lewismoten.com/projects/avioweave-liveries/">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Lewis Moten">
+<meta property="og:title" content="AvioWeave Liveries: A paint factory of recolorable aircraft designs for five vehicle types | Lewis Moten">
+<meta property="og:description" content="90 aircraft paint designs as three-color masks for airplane, helicopter, paraglider, hot-air balloon and blimp, with a gallery to pick, recolor and preview them in 3D.">
+<meta property="og:url" content="https://github.lewismoten.com/projects/avioweave-liveries/">
+<meta property="og:image" content="https://github.lewismoten.com/img/projects/avioweave-liveries.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AvioWeave Liveries: A paint factory of recolorable aircraft designs for five vehicle types | Lewis Moten">
+<meta name="twitter:description" content="90 aircraft paint designs as three-color masks for airplane, helicopter, paraglider, hot-air balloon and blimp, with a gallery to pick, recolor and preview them in 3D.">
+<meta name="twitter:image" content="https://github.lewismoten.com/img/projects/avioweave-liveries.jpg">
+<link rel="alternate" type="application/atom+xml" title="Lewis Moten posts" href="../../feed.xml">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<div class="wrap bar">
+<a class="brand" href="../../index.html">Lewis Moten</a>
+<nav aria-label="Main">
+<ul>
+<li><a href="../../index.html">Home</a></li>
+<li><a href="../../projects/index.html" aria-current="page">Projects</a></li>
+<li><a href="../../archive/index.html">Archive</a></li>
+<li><a href="../../posts/index.html">Posts</a></li>
+<li><a href="../../about/index.html">About</a></li>
+</ul>
+</nav>
+<button class="theme" type="button" id="theme" hidden>Theme</button>
+</div>
+</header>
+<main id="main" class="wrap" tabindex="-1">
+<nav aria-label="Breadcrumb" class="crumb"><a href="../../projects/index.html">Projects</a> / Airplane Simulator Devices</nav>
+<article class="project">
+<h1>AvioWeave Liveries</h1>
+<p class="sub">A paint factory of recolorable aircraft designs for five vehicle types</p>
+<img class="hero-img" src="../../img/projects/avioweave-liveries.jpg" alt="AvioWeave Liveries: From browser to cockpit. Three light airplanes in different paint schemes: white with red and blue stripes, navy with cyan and lime triangles, and yellow with a red lightning bolt and a checkered tail." width="640" height="320" decoding="async" fetchpriority="high">
+<p class="lede">90 aircraft paint designs as three-color masks for airplane, helicopter, paraglider, hot-air balloon and blimp, with a gallery to pick, recolor and preview them in 3D.</p>
+<p class="links"><a class="btn" href="https://lewismoten.github.io/avioweave-liveries/">Live demo</a> <a class="btn" href="https://github.com/lewismoten/avioweave-liveries">Source</a></p>
+<nav class="toc" aria-label="On this page"><a href="#executive-summary">Executive summary</a> · <a href="#technical-overview">Technical overview</a></nav>
+<section class="part" id="executive-summary"><h2>Executive summary</h2>
+<h3>Why it exists</h3><p>The AvioWeave Hangar models needed paint jobs anyone could recolor, without a separate texture for every color scheme.</p>
+<h3>Outcome</h3><p>I reviewed the gallery: everything looks good in general for how to pick a design, apply it, change colors, ID and vehicle type. On the real plane, the patterns look much better. Next up (v0.1.2, in progress): dropping the large white registration box from the designs, so the model draws the registration itself with an optional small backing panel.</p>
+<h3>My role</h3><p>Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.</p></section>
+<section class="part" id="technical-overview"><h2>Technical overview</h2>
+<h3>How it works</h3><p>The paint factory for AvioWeave: 90 designs, each for five vehicle types (airplane, helicopter, paraglider, hot-air balloon and blimp). Every design is a three-color mask (primary, accent, base), so any colors can be applied. A gallery lets you pick a design, apply it, change the colors, set the registration and choose the vehicle type. Format docs, an import command and a small three.js library come with it. Designs are stored as SVG and JSON; the PNGs are built.</p>
+<h3>Hard parts</h3><p>Each design has 21 pictures that must land on the right faces of any model: which edge is the wing tip, which side is the pilot's left, which are mirrored. The gallery previews designs on AvioWeave Hangar's real models (airplanes on the Needle), with its own smooth stand-in shapes for the other types.</p>
+<h3>How it was made</h3><p>Generated with ChatGPT from my Fleet design set, then turned into masks by the build.</p><h3>Stack</h3>
+<ul class="tags plain-tags"><li>JavaScript</li><li>three.js</li><li>SVG</li><li>Flight simulation</li><li>WebGL</li></ul></section>
+
+</article>
+</main>
+<footer class="foot">
+<div class="wrap">
+<p>Written and built by Lewis Moten. Project images are the social previews from each project's repository. <a href="../../feed.xml">Posts feed</a></p>
+</div>
+</footer>
+<script src="../../theme.js" defer></script>
+</body>
+</html>

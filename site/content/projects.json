@@ -638,6 +638,32 @@
       "results": "I reviewed Needle in the browser and love it: very good progress, and the canopy looks slick. Published with a live demo and 76 passing unit tests."
     },
     {
+      "slug": "avioweave-liveries",
+      "title": "AvioWeave Liveries",
+      "subtitle": "A paint factory of recolorable aircraft designs for five vehicle types",
+      "group": "Airplane Simulator Devices",
+      "featured": false,
+      "pitch": "90 aircraft paint designs as three-color masks for airplane, helicopter, paraglider, hot-air balloon and blimp, with a gallery to pick, recolor and preview them in 3D.",
+      "tags": [
+        "JavaScript",
+        "three.js",
+        "SVG",
+        "Flight simulation",
+        "WebGL"
+      ],
+      "alt": "AvioWeave Liveries: From browser to cockpit. Three light airplanes in different paint schemes: white with red and blue stripes, navy with cyan and lime triangles, and yellow with a red lightning bolt and a checkered tail.",
+      "links": {
+        "demo": "https://lewismoten.github.io/avioweave-liveries/",
+        "source": "https://github.com/lewismoten/avioweave-liveries"
+      },
+      "role": "Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.",
+      "problem": "The AvioWeave Hangar models needed paint jobs anyone could recolor, without a separate texture for every color scheme.",
+      "built": "The paint factory for AvioWeave: 90 designs, each for five vehicle types (airplane, helicopter, paraglider, hot-air balloon and blimp). Every design is a three-color mask (primary, accent, base), so any colors can be applied. A gallery lets you pick a design, apply it, change the colors, set the registration and choose the vehicle type. Format docs, an import command and a small three.js library come with it. Designs are stored as SVG and JSON; the PNGs are built.",
+      "hard": "Each design has 21 pictures that must land on the right faces of any model: which edge is the wing tip, which side is the pilot's left, which are mirrored. The gallery previews designs on AvioWeave Hangar's real models (airplanes on the Needle), with its own smooth stand-in shapes for the other types.",
+      "results": "I reviewed the gallery: everything looks good in general for how to pick a design, apply it, change colors, ID and vehicle type. On the real plane, the patterns look much better. Next up (v0.1.2, in progress): dropping the large white registration box from the designs, so the model draws the registration itself with an optional small backing panel.",
+      "made": "Generated with ChatGPT from my Fleet design set, then turned into masks by the build."
+    },
+    {
       "slug": "data-over-audio",
       "title": "Data Over Audio",
       "subtitle": "Web Audio API",

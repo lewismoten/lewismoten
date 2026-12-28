@@ -28,6 +28,7 @@ profile_groups:
       - avioweave-usb-tester
       - avioweave-knob
       - avioweave-hangar
+      - avioweave-liveries
   - heading: Browser tools and visualization
     projects:
       - data-over-audio

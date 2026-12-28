@@ -2340,5 +2340,26 @@
   "thumb": true,
   "estimate": false,
   "ndesc": false
+ },
+ {
+  "name": "avioweave-knob",
+  "description": "AvioWeave Knob. Part of the AvioWeave family of browser-based flight simulator peripherals.",
+  "origin": "2026",
+  "last": "2026",
+  "language": "JavaScript",
+  "topics": [
+   "flight-simulator",
+   "javascript",
+   "knob",
+   "rotary-encoder",
+   "usb",
+   "webhid",
+   "webusb"
+  ],
+  "pages": true,
+  "homepage": "https://lewismoten.github.io/avioweave-knob/",
+  "thumb": true,
+  "estimate": false,
+  "ndesc": false
  }
 ]

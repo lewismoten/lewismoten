@@ -589,6 +589,30 @@
       "results": "On macOS with Chrome, used on an unknown lever box: it showed up as \"FlightSimStuff Controller\", and its description was read as buttons plus five 16-bit axes from 0 to 1023. Moving each control showed which bytes each lever, the trim wheel and the flaps switch change. That mapping became the AvioWeave Power Levers library. The WebUSB, Gamepad and Web Serial tabs are not yet tested on real hardware."
     },
     {
+      "slug": "avioweave-knob",
+      "title": "AvioWeave Knob",
+      "subtitle": "Two stacked USB knobs and a button, read from the browser",
+      "group": "Airplane Simulator Devices",
+      "featured": false,
+      "pitch": "A zero-dependency JavaScript library that reads a USB box of two knobs stacked on the same center and a push button straight from a web page over WebUSB. Nothing about it says airplanes, so it works for just about anything: video scrubbing, volume, zoom or games.",
+      "tags": [
+        "JavaScript",
+        "WebUSB",
+        "Flight simulation",
+        "Hardware"
+      ],
+      "alt": "AvioWeave Knob: From browser to cockpit. A black box with two stacked knobs and a USB-C port.",
+      "links": {
+        "demo": "https://lewismoten.github.io/avioweave-knob/",
+        "source": "https://github.com/lewismoten/avioweave-knob"
+      },
+      "role": "Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.",
+      "problem": "My Sim Innovations Knobster V2 only worked with the maker's software. It is two endless knobs stacked on the same center, the top one also a push button. The knob itself is generic: it knows nothing about airplanes, so a page can use it for video scrubbing, volume, zoom or games.",
+      "built": "An MIT library: click Connect knob, pick the knob, and the page gets plain turn, press and release events plus the knob's channel letter. A GitHub Pages demo counts clicks and turns a picture of the knobs, with a pretend knob when none is plugged in. Plain JavaScript, no dependencies, no build step.",
+      "hard": "The knob is not a HID device, so it is read with WebUSB, and it stays silent until the computer says hello and tells it which pins are dials and which is the button. The start-up bytes come from facts in the maker's freely licensed library, whose README says \"You can use this software as you please.\"",
+      "results": "On a real Knobster V2, in Chrome on macOS: the knob answers the start-up hello; turning the top knob and the bottom knob both ways registers, one event per click; the button press and release register; one set-up round kept it reporting for minutes, with no repeats needed; a full turn is 16 clicks. It works in the browser with the library's own Connect knob page."
+    },
+    {
       "slug": "data-over-audio",
       "title": "Data Over Audio",
       "subtitle": "Web Audio API",

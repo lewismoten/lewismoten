@@ -2441,5 +2441,68 @@
   "thumb": true,
   "estimate": false,
   "ndesc": false
+ },
+ {
+  "name": "avioweave-hotas",
+  "description": "AvioWeave HOTAS: read a flight stick and twin throttle set in the browser (WebHID, Gamepad API fallback). Part of the AvioWeave family of browser-based flight simulator peripherals.",
+  "origin": "2026",
+  "last": "2026",
+  "language": "JavaScript",
+  "topics": [
+   "avioweave",
+   "flight-simulator",
+   "gamepad",
+   "hotas",
+   "javascript",
+   "joystick",
+   "throttle",
+   "webhid"
+  ],
+  "pages": true,
+  "homepage": "https://lewismoten.github.io/avioweave-hotas/",
+  "thumb": true,
+  "estimate": false,
+  "ndesc": false
+ },
+ {
+  "name": "avioweave-cockpit",
+  "description": "AvioWeave Cockpit. Part of the AvioWeave family of browser-based flight simulator peripherals.",
+  "origin": "2026",
+  "last": "2026",
+  "language": "JavaScript",
+  "topics": [
+   "cockpit",
+   "dashboard",
+   "flight-simulator",
+   "gauges",
+   "javascript"
+  ],
+  "pages": true,
+  "homepage": "https://lewismoten.github.io/avioweave-cockpit/",
+  "thumb": true,
+  "estimate": false,
+  "ndesc": false
+ },
+ {
+  "name": "avioweave-cockpit-designer",
+  "description": "AvioWeave Cockpit Designer: drag-and-drop cockpit and vehicle dashboards with snap, and a laser cut/engrave SVG export for real panels.",
+  "origin": "2026",
+  "last": "2026",
+  "language": "JavaScript",
+  "topics": [
+   "avioweave",
+   "cockpit",
+   "dashboard",
+   "flight-simulator",
+   "gauges",
+   "javascript",
+   "laser-cutting",
+   "svg"
+  ],
+  "pages": true,
+  "homepage": "https://lewismoten.github.io/avioweave-cockpit-designer/",
+  "thumb": true,
+  "estimate": false,
+  "ndesc": false
  }
 ]

@@ -31,6 +31,9 @@ profile_groups:
       - avioweave-yoke
       - avioweave-hangar
       - avioweave-liveries
+      - avioweave-hotas
+      - avioweave-cockpit
+      - avioweave-cockpit-designer
   - heading: Browser tools and visualization
     projects:
       - data-over-audio

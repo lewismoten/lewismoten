@@ -1,0 +1,14 @@
+# Project card used by the profile README and selected-projects PDF.
+name: AvioWeave Cockpit Designer
+title: "AvioWeave Cockpit Designer | Drag-and-drop dashboards with a laser-cut panel export"
+image: avioweave-cockpit-designer.jpg
+description: >-
+  A browser designer for cockpit and vehicle dashboards: drop gauges and flight hardware on a panel,
+  snap them into place, and download laser cut and engrave SVGs, tiled to the laser bed, with a
+  glareshield, an enclosure and an assembly guide. Part of AvioWeave, browser-based flight simulator
+  peripherals.
+links:
+  - label: Live demo
+    url: https://lewismoten.github.io/avioweave-cockpit-designer/
+  - label: Source
+    url: https://github.com/lewismoten/avioweave-cockpit-designer

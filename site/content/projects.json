@@ -712,6 +712,78 @@
       "made": "Generated with ChatGPT from my Fleet design set, then turned into masks by the build."
     },
     {
+      "slug": "avioweave-hotas",
+      "title": "AvioWeave HOTAS",
+      "subtitle": "A flight stick and twin throttle, read from the browser",
+      "group": "Airplane Simulator Devices",
+      "featured": false,
+      "pitch": "A zero-dependency JavaScript library that reads a flight stick and twin throttle set straight from a web page: stick axes and hats, both levers, dials, switches and the mode switch, with no driver or desktop software.",
+      "tags": [
+        "JavaScript",
+        "WebHID",
+        "Flight simulation",
+        "Hardware"
+      ],
+      "alt": "AvioWeave HOTAS: From browser to cockpit. A black twin-lever throttle with toggle switches between guard bars, dials and silver hats, beside a flight stick with hats and buttons on its grip.",
+      "links": {
+        "demo": "https://lewismoten.github.io/avioweave-hotas/",
+        "source": "https://github.com/lewismoten/avioweave-hotas"
+      },
+      "role": "Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.",
+      "problem": "My stick and throttle are a hands-on-throttle-and-stick set: a flight stick for the right hand and a twin-lever throttle for the left. To the computer they are two plain USB game controllers.",
+      "built": "An MIT library using WebHID, with a Gamepad API fallback. It turns each part's reports, decoded from its own HID description, into roll, pitch, twist, lever power on the printed scale, dials, hats and named buttons, with calibration and on/off switch helpers. It only reads; nothing is sent to either part. The demo draws both parts, flies a 3D airplane and works without hardware.",
+      "hard": "The stick's fine 16-bit axes wobble on their own, so it reports constantly; a move only counts past 1% of travel. The throttle sends occasional bad reports, so a filter drops one-report all-on bytes and impossible pairs, like both ends of one switch.",
+      "results": "On the real stick and throttle, with Chrome on macOS: both connect in the browser and match the known report layouts. Buttons, the SLD slide switch and the mode switch report correctly. Dial G's direction was checked by hand. My throttle sends occasional one-byte all-on glitch reports on any hub or power; the filter was tested against those real frames. I reviewed my corrections to the drawings' layout on screen. Button actions in the demo, the 3D view, the stick's hat directions, Windows, Linux and the Gamepad API path are not confirmed yet."
+    },
+    {
+      "slug": "avioweave-cockpit",
+      "title": "AvioWeave Cockpit",
+      "subtitle": "A dashboard of flight instruments drawn in the browser",
+      "group": "Airplane Simulator Devices",
+      "featured": false,
+      "pitch": "A zero-dependency JavaScript library that draws a dashboard of flight instruments in a web page: pick the gauges and layout in a small JSON config, feed it plain numbers, and the needles move.",
+      "tags": [
+        "JavaScript",
+        "Canvas",
+        "Flight simulation",
+        "Data visualization"
+      ],
+      "alt": "AvioWeave Cockpit: From browser to cockpit. A dark instrument panel with a six pack of round flight gauges, radio and autopilot displays, a row of engine gauges, switches, warning lights and a gear handle.",
+      "links": {
+        "demo": "https://lewismoten.github.io/avioweave-cockpit/",
+        "source": "https://github.com/lewismoten/avioweave-cockpit"
+      },
+      "role": "Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.",
+      "problem": "A home cockpit needs instruments to look at, not just controls to hold. This is the on-screen part: a dashboard sized and laid out freely, from a classic trainer's six pack to a glass panel, fed by any simulator's numbers.",
+      "built": "An MIT library of 29 gauges: round flight instruments, navigation, engine and electrical gauges, a switch row, an autopilot panel, a glass flight display and a moving map, with seven ready-made layouts. Many have knobs and buttons that work like the real ones. Each gauge is its own module, so a bundler keeps only what is imported. The demo runs a pretend flight from startup to shutdown beside a 3D airplane.",
+      "hard": "The instruments behave like real ones, quirks included: the heading indicator's gyro drifts and must be lined up with the magnetic compass, whose card reads backwards and shifts with electrical load. Swapping gauges by drag and drop keeps trim and gear set by the pilot.",
+      "results": "I use these gauges in my AvioWeave demos. The gauges, layouts, working controls and pretend flight are built and covered by unit and headless browser tests; I have not reviewed each gauge one by one."
+    },
+    {
+      "slug": "avioweave-cockpit-designer",
+      "title": "AvioWeave Cockpit Designer",
+      "subtitle": "Drag-and-drop dashboards with a laser-cut panel export",
+      "group": "Airplane Simulator Devices",
+      "featured": false,
+      "pitch": "A browser designer for cockpit and vehicle dashboards: drop gauges or real flight hardware on a panel, snap them into place, watch them move, and download laser cut and engrave SVGs.",
+      "tags": [
+        "JavaScript",
+        "SVG",
+        "Laser cutting",
+        "Flight simulation"
+      ],
+      "alt": "AvioWeave Cockpit Designer: From browser to cockpit. A laser cutting round instrument holes and screw holes in a wooden panel.",
+      "links": {
+        "demo": "https://lewismoten.github.io/avioweave-cockpit-designer/",
+        "source": "https://github.com/lewismoten/avioweave-cockpit-designer"
+      },
+      "role": "Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.",
+      "problem": "A real home cockpit needs a panel with a hole for every gauge and device, in the right place and at the right size. Laying that out by hand is slow, and one wrong hole wastes a sheet.",
+      "built": "An MIT web app with 59 gauges, eight AvioWeave hardware devices at real size, 15 vehicle presets, snapping, alignment and undo. It exports laser SVGs with red cut and black engrave lines, splits panels bigger than the laser bed into joined tiles, and adds a glareshield, an enclosure, nested sheets, an assembly guide and a 3D view.",
+      "hard": "Every size needs a source, so estimated hardware is drawn hatched with a measure-first warning. The designer keeps a minimum web of wood between holes, checks device bodies behind the panel for collisions, and keeps tile seams away from every cutout.",
+      "results": "I reviewed the 3D layout and the keep-out regions on screen. Nothing has been cut yet, so the laser files, joints, bent corners and hardware fit are built but not tried on a real cutter."
+    },
+    {
       "slug": "data-over-audio",
       "title": "Data Over Audio",
       "subtitle": "Web Audio API",

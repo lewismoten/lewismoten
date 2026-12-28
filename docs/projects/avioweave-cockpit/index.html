@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AvioWeave Cockpit: A dashboard of flight instruments drawn in the browser | Lewis Moten</title>
+<meta name="description" content="A zero-dependency JavaScript library that draws a dashboard of flight instruments in a web page: pick the gauges and layout in a small JSON config, feed it plain numbers, and the needles move.">
+<link rel="canonical" href="https://github.lewismoten.com/projects/avioweave-cockpit/">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Lewis Moten">
+<meta property="og:title" content="AvioWeave Cockpit: A dashboard of flight instruments drawn in the browser | Lewis Moten">
+<meta property="og:description" content="A zero-dependency JavaScript library that draws a dashboard of flight instruments in a web page: pick the gauges and layout in a small JSON config, feed it plain numbers, and the needles move.">
+<meta property="og:url" content="https://github.lewismoten.com/projects/avioweave-cockpit/">
+<meta property="og:image" content="https://github.lewismoten.com/img/projects/avioweave-cockpit.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AvioWeave Cockpit: A dashboard of flight instruments drawn in the browser | Lewis Moten">
+<meta name="twitter:description" content="A zero-dependency JavaScript library that draws a dashboard of flight instruments in a web page: pick the gauges and layout in a small JSON config, feed it plain numbers, and the needles move.">
+<meta name="twitter:image" content="https://github.lewismoten.com/img/projects/avioweave-cockpit.jpg">
+<link rel="alternate" type="application/atom+xml" title="Lewis Moten posts" href="../../feed.xml">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<div class="wrap bar">
+<a class="brand" href="../../index.html">Lewis Moten</a>
+<nav aria-label="Main">
+<ul>
+<li><a href="../../index.html">Home</a></li>
+<li><a href="../../projects/index.html" aria-current="page">Projects</a></li>
+<li><a href="../../archive/index.html">Archive</a></li>
+<li><a href="../../posts/index.html">Posts</a></li>
+<li><a href="../../about/index.html">About</a></li>
+</ul>
+</nav>
+<button class="theme" type="button" id="theme" hidden>Theme</button>
+</div>
+</header>
+<main id="main" class="wrap" tabindex="-1">
+<nav aria-label="Breadcrumb" class="crumb"><a href="../../projects/index.html">Projects</a> / Airplane Simulator Devices</nav>
+<article class="project">
+<h1>AvioWeave Cockpit</h1>
+<p class="sub">A dashboard of flight instruments drawn in the browser</p>
+<img class="hero-img" src="../../img/projects/avioweave-cockpit.jpg" alt="AvioWeave Cockpit: From browser to cockpit. A dark instrument panel with a six pack of round flight gauges, radio and autopilot displays, a row of engine gauges, switches, warning lights and a gear handle." width="640" height="320" decoding="async" fetchpriority="high">
+<p class="lede">A zero-dependency JavaScript library that draws a dashboard of flight instruments in a web page: pick the gauges and layout in a small JSON config, feed it plain numbers, and the needles move.</p>
+<p class="links"><a class="btn" href="https://lewismoten.github.io/avioweave-cockpit/">Live demo</a> <a class="btn" href="https://github.com/lewismoten/avioweave-cockpit">Source</a></p>
+<nav class="toc" aria-label="On this page"><a href="#executive-summary">Executive summary</a> · <a href="#technical-overview">Technical overview</a></nav>
+<section class="part" id="executive-summary"><h2>Executive summary</h2>
+<h3>Why it exists</h3><p>A home cockpit needs instruments to look at, not just controls to hold. This is the on-screen part: a dashboard sized and laid out freely, from a classic trainer's six pack to a glass panel, fed by any simulator's numbers.</p>
+<h3>Outcome</h3><p>I use these gauges in my AvioWeave demos. The gauges, layouts, working controls and pretend flight are built and covered by unit and headless browser tests; I have not reviewed each gauge one by one.</p>
+<h3>My role</h3><p>Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.</p></section>
+<section class="part" id="technical-overview"><h2>Technical overview</h2>
+<h3>How it works</h3><p>An MIT library of 29 gauges: round flight instruments, navigation, engine and electrical gauges, a switch row, an autopilot panel, a glass flight display and a moving map, with seven ready-made layouts. Many have knobs and buttons that work like the real ones. Each gauge is its own module, so a bundler keeps only what is imported. The demo runs a pretend flight from startup to shutdown beside a 3D airplane.</p>
+<h3>Hard parts</h3><p>The instruments behave like real ones, quirks included: the heading indicator's gyro drifts and must be lined up with the magnetic compass, whose card reads backwards and shifts with electrical load. Swapping gauges by drag and drop keeps trim and gear set by the pilot.</p><h3>Stack</h3>
+<ul class="tags plain-tags"><li>JavaScript</li><li>Canvas</li><li>Flight simulation</li><li>Data visualization</li></ul></section>
+
+</article>
+</main>
+<footer class="foot">
+<div class="wrap">
+<p>Written and built by Lewis Moten. Project images are the social previews from each project's repository. <a href="../../feed.xml">Posts feed</a></p>
+</div>
+</footer>
+<script src="../../theme.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AvioWeave Hangar: 3D aircraft models for browser games, in three levels of detail | Lewis Moten</title>
+<meta name="description" content="Original 3D vehicle models for three.js games and demos: a light airplane, a helicopter and a paraglider, each in three levels of detail on one shared paint system.">
+<link rel="canonical" href="https://github.lewismoten.com/projects/avioweave-hangar/">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Lewis Moten">
+<meta property="og:title" content="AvioWeave Hangar: 3D aircraft models for browser games, in three levels of detail | Lewis Moten">
+<meta property="og:description" content="Original 3D vehicle models for three.js games and demos: a light airplane, a helicopter and a paraglider, each in three levels of detail on one shared paint system.">
+<meta property="og:url" content="https://github.lewismoten.com/projects/avioweave-hangar/">
+<meta property="og:image" content="https://github.lewismoten.com/img/projects/avioweave-hangar.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AvioWeave Hangar: 3D aircraft models for browser games, in three levels of detail | Lewis Moten">
+<meta name="twitter:description" content="Original 3D vehicle models for three.js games and demos: a light airplane, a helicopter and a paraglider, each in three levels of detail on one shared paint system.">
+<meta name="twitter:image" content="https://github.lewismoten.com/img/projects/avioweave-hangar.jpg">
+<link rel="alternate" type="application/atom+xml" title="Lewis Moten posts" href="../../feed.xml">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<div class="wrap bar">
+<a class="brand" href="../../index.html">Lewis Moten</a>
+<nav aria-label="Main">
+<ul>
+<li><a href="../../index.html">Home</a></li>
+<li><a href="../../projects/index.html" aria-current="page">Projects</a></li>
+<li><a href="../../archive/index.html">Archive</a></li>
+<li><a href="../../posts/index.html">Posts</a></li>
+<li><a href="../../about/index.html">About</a></li>
+</ul>
+</nav>
+<button class="theme" type="button" id="theme" hidden>Theme</button>
+</div>
+</header>
+<main id="main" class="wrap" tabindex="-1">
+<nav aria-label="Breadcrumb" class="crumb"><a href="../../projects/index.html">Projects</a> / Airplane Simulator Devices</nav>
+<article class="project">
+<h1>AvioWeave Hangar</h1>
+<p class="sub">3D aircraft models for browser games, in three levels of detail</p>
+<img class="hero-img" src="../../img/projects/avioweave-hangar.jpg" alt="AvioWeave Hangar: From browser to cockpit. A white and blue low-wing light airplane with a bubble canopy, parked in front of a lit hangar." width="640" height="320" decoding="async" fetchpriority="high">
+<p class="lede">Original 3D vehicle models for three.js games and demos: a light airplane, a helicopter and a paraglider, each in three levels of detail on one shared paint system.</p>
+<p class="links"><a class="btn" href="https://lewismoten.github.io/avioweave-hangar/">Live demo</a> <a class="btn" href="https://github.com/lewismoten/avioweave-hangar">Source</a></p>
+<nav class="toc" aria-label="On this page"><a href="#executive-summary">Executive summary</a> · <a href="#technical-overview">Technical overview</a></nav>
+<section class="part" id="executive-summary"><h2>Executive summary</h2>
+<h3>Why it exists</h3><p>My browser cockpit demos needed aircraft to show what the switches and levers do, and I wanted models anyone could drop into their own games without borrowing a real maker's designs.</p>
+<h3>Outcome</h3><p>I reviewed Needle in the browser and love it: very good progress, and the canopy looks slick. Published with a live demo and 76 passing unit tests.</p>
+<h3>My role</h3><p>Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.</p></section>
+<section class="part" id="technical-overview"><h2>Technical overview</h2>
+<h3>How it works</h3><p>An MIT library of plain JavaScript modules with no build step; three.js is the only dependency. Needle is a light airplane with a sliding bubble canopy, retractable gear, every outside light and inflating de-ice boots. Whorl is a helicopter with a searchlight and doors. Bobbin is a paraglider with an optional paramotor. All three are built from code, share one paint system and drive from the same state object. A keyboard demo runs on GitHub Pages. Next up: a livery picker linked to a separate liveries gallery, a hot-air balloon and a blimp.</p>
+<h3>Hard parts</h3><p>Each model comes in three levels of detail that switch with camera distance, and every level keeps the paint and moving parts. A realistic Sim mode shows only what a real aircraft shows, while Demo mode adds glows and exaggerated surface swings to explain what each switch does.</p><h3>Stack</h3>
+<ul class="tags plain-tags"><li>JavaScript</li><li>three.js</li><li>3D</li><li>Flight simulation</li><li>WebGL</li></ul></section>
+
+</article>
+</main>
+<footer class="foot">
+<div class="wrap">
+<p>Written and built by Lewis Moten. Project images are the social previews from each project's repository. <a href="../../feed.xml">Posts feed</a></p>
+</div>
+</footer>
+<script src="../../theme.js" defer></script>
+</body>
+</html>

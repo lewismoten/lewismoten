@@ -27,6 +27,7 @@ profile_groups:
       - avioweave-power-levers
       - avioweave-usb-tester
       - avioweave-knob
+      - avioweave-hangar
   - heading: Browser tools and visualization
     projects:
       - data-over-audio

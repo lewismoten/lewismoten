@@ -613,6 +613,31 @@
       "results": "On a real Knobster V2, in Chrome on macOS: the knob answers the start-up hello; turning the top knob and the bottom knob both ways registers, one event per click; the button press and release register; one set-up round kept it reporting for minutes, with no repeats needed; a full turn is 16 clicks. It works in the browser with the library's own Connect knob page."
     },
     {
+      "slug": "avioweave-hangar",
+      "title": "AvioWeave Hangar",
+      "subtitle": "3D aircraft models for browser games, in three levels of detail",
+      "group": "Airplane Simulator Devices",
+      "featured": false,
+      "pitch": "Original 3D vehicle models for three.js games and demos: a light airplane, a helicopter and a paraglider, each in three levels of detail on one shared paint system.",
+      "tags": [
+        "JavaScript",
+        "three.js",
+        "3D",
+        "Flight simulation",
+        "WebGL"
+      ],
+      "alt": "AvioWeave Hangar: From browser to cockpit. A white and blue low-wing light airplane with a bubble canopy, parked in front of a lit hangar.",
+      "links": {
+        "demo": "https://lewismoten.github.io/avioweave-hangar/",
+        "source": "https://github.com/lewismoten/avioweave-hangar"
+      },
+      "role": "Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.",
+      "problem": "My browser cockpit demos needed aircraft to show what the switches and levers do, and I wanted models anyone could drop into their own games without borrowing a real maker's designs.",
+      "built": "An MIT library of plain JavaScript modules with no build step; three.js is the only dependency. Needle is a light airplane with a sliding bubble canopy, retractable gear, every outside light and inflating de-ice boots. Whorl is a helicopter with a searchlight and doors. Bobbin is a paraglider with an optional paramotor. All three are built from code, share one paint system and drive from the same state object. A keyboard demo runs on GitHub Pages. Next up: a livery picker linked to a separate liveries gallery, a hot-air balloon and a blimp.",
+      "hard": "Each model comes in three levels of detail that switch with camera distance, and every level keeps the paint and moving parts. A realistic Sim mode shows only what a real aircraft shows, while Demo mode adds glows and exaggerated surface swings to explain what each switch does.",
+      "results": "I reviewed Needle in the browser and love it: very good progress, and the canopy looks slick. Published with a live demo and 76 passing unit tests."
+    },
+    {
       "slug": "data-over-audio",
       "title": "Data Over Audio",
       "subtitle": "Web Audio API",

@@ -27,6 +27,8 @@ profile_groups:
       - avioweave-power-levers
       - avioweave-usb-tester
       - avioweave-knob
+      - avioweave-rudder-pedals
+      - avioweave-yoke
       - avioweave-hangar
       - avioweave-liveries
   - heading: Browser tools and visualization

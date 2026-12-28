@@ -2363,6 +2363,45 @@
   "ndesc": false
  },
  {
+  "name": "avioweave-rudder-pedals",
+  "description": "AvioWeave Rudder Pedals. USB rudder pedals with toe brakes, read from the browser. Part of the AvioWeave family of browser-based flight simulator peripherals.",
+  "origin": "2026",
+  "last": "2026",
+  "language": "JavaScript",
+  "topics": [
+   "flight-simulator",
+   "gamepad",
+   "javascript",
+   "rudder-pedals",
+   "webhid"
+  ],
+  "pages": true,
+  "homepage": "https://lewismoten.github.io/avioweave-rudder-pedals/",
+  "thumb": true,
+  "estimate": false,
+  "ndesc": false
+ },
+ {
+  "name": "avioweave-yoke",
+  "description": "AvioWeave Yoke. Part of the AvioWeave family of browser-based flight simulator peripherals.",
+  "origin": "2026",
+  "last": "2026",
+  "language": "JavaScript",
+  "topics": [
+   "cockpit",
+   "flight-simulator",
+   "gamepad",
+   "javascript",
+   "webhid",
+   "yoke"
+  ],
+  "pages": true,
+  "homepage": "https://lewismoten.github.io/avioweave-yoke/",
+  "thumb": true,
+  "estimate": false,
+  "ndesc": false
+ },
+ {
   "name": "avioweave-hangar",
   "description": "AvioWeave Hangar. AvioWeave's own 3D vehicle models for three.js games, in three levels of detail. Part of the AvioWeave family of browser-based flight simulator projects.",
   "origin": "2026",

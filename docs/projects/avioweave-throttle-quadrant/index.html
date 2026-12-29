@@ -3,67 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AvioWeave Throttle Quadrant: A USB throttle quadrant read and lit from the browser | Lewis Moten</title>
-<meta name="description" content="A zero-dependency JavaScript library that reads a USB flight simulator throttle quadrant's six levers, autopilot controls, gear and flaps levers, trim wheel and seven switches, and sets its autopilot, gear and warning lights straight from a web page, with no driver or desktop software.">
-<link rel="canonical" href="https://github.lewismoten.com/projects/avioweave-throttle-quadrant/">
-
-<meta property="og:type" content="article">
-<meta property="og:site_name" content="Lewis Moten">
-<meta property="og:title" content="AvioWeave Throttle Quadrant: A USB throttle quadrant read and lit from the browser | Lewis Moten">
-<meta property="og:description" content="A zero-dependency JavaScript library that reads a USB flight simulator throttle quadrant's six levers, autopilot controls, gear and flaps levers, trim wheel and seven switches, and sets its autopilot, gear and warning lights straight from a web page, with no driver or desktop software.">
-<meta property="og:url" content="https://github.lewismoten.com/projects/avioweave-throttle-quadrant/">
-<meta property="og:image" content="https://github.lewismoten.com/img/projects/avioweave-throttle-quadrant.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="AvioWeave Throttle Quadrant: A USB throttle quadrant read and lit from the browser | Lewis Moten">
-<meta name="twitter:description" content="A zero-dependency JavaScript library that reads a USB flight simulator throttle quadrant's six levers, autopilot controls, gear and flaps levers, trim wheel and seven switches, and sets its autopilot, gear and warning lights straight from a web page, with no driver or desktop software.">
-<meta name="twitter:image" content="https://github.lewismoten.com/img/projects/avioweave-throttle-quadrant.jpg">
-<link rel="alternate" type="application/atom+xml" title="Lewis Moten posts" href="../../feed.xml">
-<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
-<link rel="stylesheet" href="../../style.css">
+<title>AvioWeave Throttle Quadrant has moved</title>
+<link rel="canonical" href="https://lewismoten.github.io/avioweave/#avioweave-throttle-quadrant">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=https://lewismoten.github.io/avioweave/#avioweave-throttle-quadrant">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="top">
-<div class="wrap bar">
-<a class="brand" href="../../index.html">Lewis Moten</a>
-<nav aria-label="Main">
-<ul>
-<li><a href="../../index.html">Home</a></li>
-<li><a href="../../projects/index.html" aria-current="page">Projects</a></li>
-<li><a href="../../archive/index.html">Archive</a></li>
-<li><a href="../../posts/index.html">Posts</a></li>
-<li><a href="../../about/index.html">About</a></li>
-</ul>
-</nav>
-<button class="theme" type="button" id="theme" hidden>Theme</button>
-</div>
-</header>
-<main id="main" class="wrap" tabindex="-1">
-<nav aria-label="Breadcrumb" class="crumb"><a href="../../projects/index.html">Projects</a> / Airplane Simulator Devices</nav>
-<article class="project">
-<h1>AvioWeave Throttle Quadrant</h1>
-<p class="sub">A USB throttle quadrant read and lit from the browser</p>
-<img class="hero-img" src="../../img/projects/avioweave-throttle-quadrant.jpg" alt="AvioWeave Throttle Quadrant: From browser to cockpit. A throttle quadrant with six levers in black, blue and red, a row of autopilot buttons between two knobs, three green gear lights in a triangle, a gear lever and a trim wheel." width="640" height="320" decoding="async" fetchpriority="high">
-<p class="lede">A zero-dependency JavaScript library that reads a USB flight simulator throttle quadrant's six levers, autopilot controls, gear and flaps levers, trim wheel and seven switches, and sets its autopilot, gear and warning lights straight from a web page, with no driver or desktop software.</p>
-<p class="links"><a class="btn" href="https://lewismoten.github.io/avioweave-throttle-quadrant/">Live demo</a> <a class="btn" href="https://github.com/lewismoten/avioweave-throttle-quadrant">Source</a></p>
-<nav class="toc" aria-label="On this page"><a href="#executive-summary">Executive summary</a> · <a href="#technical-overview">Technical overview</a></nav>
-<section class="part" id="executive-summary"><h2>Executive summary</h2>
-<h3>Why it exists</h3><p>My throttle quadrant only worked with the maker's software. It has six levers, an autopilot strip with a selector and knob, gear and flaps levers, a trim wheel, seven toggle switches, and 25 lights: eight autopilot buttons, three gear lights and 14 warning lights.</p>
-<h3>Outcome</h3><p>Tested on model HC003042 with macOS and Chrome: the chooser connects with no driver; each lever drives its own pictured lever (forward = 100%) and registers past its detent; handle buttons work in slots 1 to 5; knob clicks register; all 25 lights and the seven switches respond, and switch positions are right on connect. Windows and Linux are untested on hardware.</p>
-<h3>My role</h3><p>Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.</p></section>
-<section class="part" id="technical-overview"><h2>Technical overview</h2>
-<h3>How it works</h3><p>An MIT library using WebHID, with a Gamepad API fallback. It decodes input from the device's own HID report descriptor instead of guessed bytes, and sets every light with one feature report. The one-screen demo flies a pretend airplane: a clickable picture of the quadrant, an on-screen autopilot display, warning lights with a plain-words reason, and a 3D airplane whose gear, flaps, trim tab and propeller follow the controls.</p>
-<h3>Hard parts</h3><p>Handle buttons depend on which handle sits in which slot, and the sources disagreed. Moving one go-around handle slot to slot settled it: slots 1 to 5 report #29, #9, #10, #11 and #12; slot 6 has no contacts. Bridging the third contact in slots 2 to 4 gave #29, #30 and #48. No reverse engineering.</p><h3>Stack</h3>
-<ul class="tags plain-tags"><li>JavaScript</li><li>WebHID</li><li>Flight simulation</li><li>Hardware</li><li>three.js</li></ul></section>
-
-</article>
-</main>
-<footer class="foot">
-<div class="wrap">
-<p>Written and built by Lewis Moten. Project images are the social previews from each project's repository. <a href="../../feed.xml">Posts feed</a></p>
-</div>
-</footer>
-<script src="../../theme.js" defer></script>
+<p>AvioWeave Throttle Quadrant has moved to <a href="https://lewismoten.github.io/avioweave/#avioweave-throttle-quadrant">https://lewismoten.github.io/avioweave/#avioweave-throttle-quadrant</a>.</p>
 </body>
 </html>

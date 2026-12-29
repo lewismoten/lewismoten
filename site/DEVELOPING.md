@@ -9,7 +9,7 @@ The site: a home page, a case study for each project, and short dated project po
 | Path | What it holds |
 | --- | --- |
 | `build.mjs` | The build script. Reads the content, writes `../docs/`. |
-| `site.json` | Name, headline, intro, About text, contact links, resume links, navigation; `url` (canonical base) and `hosted` (links to projects that moved to my own domain: old URL prefix -> new URL, applied to every page at build time). |
+| `site.json` | Name, headline, intro, About text, contact links, resume links, navigation; `url` (canonical base) and `hosted` (links to projects that moved to my own domain: old URL prefix -> new URL, applied to every page at build time); `redirects` (old page path -> `{ title, to }`: the build writes a small page there that sends visitors on, so old links keep working). |
 | `content/projects.json` | One entry per project, in groups. |
 | `content/posts/*.md` | One short post per file. |
 | `img/` | Images. `img/projects/<slug>.jpg` is the project's social preview (640 x 320, the hero and the `og:image`). `<slug>-sm.jpg` is its miniature (320 x 160) for cards. |
@@ -33,6 +33,9 @@ npx http-server ../docs -p 8150
 Or open `../docs/index.html` straight from the file system: the build writes every link between pages as a relative link ending in `index.html`, so it works without a server. The 404 page is the exception (GitHub serves it at any depth), so its links go to the live site.
 
 ## Add a project
+
+AvioWeave repositories are not added here one by one: they go on the [AvioWeave hub](https://lewismoten.github.io/avioweave/) (its `repos.json`, then `python3 scripts/update.py` in that repository), and this site keeps a single AvioWeave entry that links to it.
+
 
 Add an object to `content/projects.json`:
 

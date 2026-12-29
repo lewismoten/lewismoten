@@ -1,0 +1,16 @@
+# Project card used by the profile README and selected-projects PDF.
+name: AvioWeave
+title: "AvioWeave | Small open-source libraries for flight simulation in the browser"
+image: avioweave.jpg
+description: >-
+  A family of 20 small, reusable open-source repositories for flight simulation in the
+  browser: USB cockpit hardware over WebHID and WebUSB, flight instruments, 3D aircraft and
+  people, a sim of a real US county built only from public data, and a free ground school.
+  Every repository is listed with its demo on the AvioWeave hub.
+links:
+  - label: All AvioWeave libraries
+    url: https://lewismoten.github.io/avioweave/
+  - label: Sim live demo
+    url: https://lewismoten.github.io/avioweave-sim/
+  - label: Source
+    url: https://github.com/lewismoten/avioweave

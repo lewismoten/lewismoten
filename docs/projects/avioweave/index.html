@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AvioWeave: Small open-source libraries for flight simulation in the browser | Lewis Moten</title>
+<meta name="description" content="A family of 20 small, reusable open-source repositories for flight simulation in the browser: USB cockpit hardware over WebHID and WebUSB, flight instruments, 3D aircraft and people, a sim of a real US county, and a free ground school.">
+<link rel="canonical" href="https://github.lewismoten.com/projects/avioweave/">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Lewis Moten">
+<meta property="og:title" content="AvioWeave: Small open-source libraries for flight simulation in the browser | Lewis Moten">
+<meta property="og:description" content="A family of 20 small, reusable open-source repositories for flight simulation in the browser: USB cockpit hardware over WebHID and WebUSB, flight instruments, 3D aircraft and people, a sim of a real US county, and a free ground school.">
+<meta property="og:url" content="https://github.lewismoten.com/projects/avioweave/">
+<meta property="og:image" content="https://github.lewismoten.com/img/projects/avioweave.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AvioWeave: Small open-source libraries for flight simulation in the browser | Lewis Moten">
+<meta name="twitter:description" content="A family of 20 small, reusable open-source repositories for flight simulation in the browser: USB cockpit hardware over WebHID and WebUSB, flight instruments, 3D aircraft and people, a sim of a real US county, and a free ground school.">
+<meta name="twitter:image" content="https://github.lewismoten.com/img/projects/avioweave.jpg">
+<link rel="alternate" type="application/atom+xml" title="Lewis Moten posts" href="../../feed.xml">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<div class="wrap bar">
+<a class="brand" href="../../index.html">Lewis Moten</a>
+<nav aria-label="Main">
+<ul>
+<li><a href="../../index.html">Home</a></li>
+<li><a href="../../projects/index.html" aria-current="page">Projects</a></li>
+<li><a href="../../archive/index.html">Archive</a></li>
+<li><a href="../../posts/index.html">Posts</a></li>
+<li><a href="../../about/index.html">About</a></li>
+</ul>
+</nav>
+<button class="theme" type="button" id="theme" hidden>Theme</button>
+</div>
+</header>
+<main id="main" class="wrap" tabindex="-1">
+<nav aria-label="Breadcrumb" class="crumb"><a href="../../projects/index.html">Projects</a> / Airplane Simulator Devices</nav>
+<article class="project">
+<h1>AvioWeave</h1>
+<p class="sub">Small open-source libraries for flight simulation in the browser</p>
+<img class="hero-img" src="../../img/projects/avioweave.jpg" alt="AvioWeave: 20 small open-source pieces for flight simulation in the browser. A grid of the project previews: the sim, terrain, aircraft, paint schemes, people, cockpit gauges, USB panels, a yoke, pedals and a HOTAS." width="640" height="320" decoding="async" fetchpriority="high">
+<p class="lede">A family of 20 small, reusable open-source repositories for flight simulation in the browser: USB cockpit hardware over WebHID and WebUSB, flight instruments, 3D aircraft and people, a sim of a real US county, and a free ground school.</p>
+<p class="links"><a class="btn" href="https://lewismoten.github.io/avioweave-sim/">Live demo</a> <a class="btn" href="https://github.com/lewismoten/avioweave">Source</a> <a class="btn" href="https://lewismoten.github.io/avioweave/">All AvioWeave libraries</a> <a class="btn" href="https://lewismoten.github.io/avioweave-ground-school/">Ground School</a> <a class="btn" href="https://lewismoten.github.io/avioweave-cockpit/">Cockpit gauges</a> <a class="btn" href="https://youtu.be/faX8tNWZ3VU">Real Cockpit Gauges, Running in a Web Browser on a Mac</a></p>
+<nav class="toc" aria-label="On this page"><a href="#executive-summary">Executive summary</a> · <a href="#technical-overview">Technical overview</a></nav>
+<section class="part" id="executive-summary"><h2>Executive summary</h2>
+<h3>Why it exists</h3><p>Home flight simulation usually means desktop software and a driver from each hardware maker. I wanted cockpit hardware, instruments and a whole sim to work from a plain web page, in small pieces anyone can reuse on their own.</p>
+<h3>Outcome</h3><p>The instrument panel works with two real panels at once in Chrome on macOS, and the other hardware libraries list what was seen on my own devices. I studied with the Ground School phonetic and instruments courses, and they work for me. The sim runs as a static live demo on GitHub Pages.</p>
+<h3>My role</h3><p>Author. Each piece is its own MIT repository with a README and, for most, a live demo.</p></section>
+<section class="part" id="technical-overview"><h2>Technical overview</h2>
+<h3>How it works</h3><p>Ten hardware libraries read and light USB flight gear with WebHID or WebUSB: a yoke, rudder pedals, a HOTAS, throttles, a knob box, a gauge screen and switch, radio and autopilot panels. Cockpit draws 29 flight instruments, and Cockpit Designer exports a panel as laser-cut SVGs. Hangar, Liveries and People give three.js games aircraft, 90 paint schemes and rigged characters. AvioWeave Sim lets you drive and fly a real Virginia county built only from public data. Ground School teaches student pilots, and Radio Chatter plays small-airport radio traffic. A <a href="https://lewismoten.github.io/avioweave/">hub page</a> lists them all.</p>
+<h3>Hard parts</h3><p>Every device sends its own, often undocumented, report format, so each library maps what the device really sends, and its README says what was seen on real hardware. Small pieces each ship their own demo and tests; the larger apps vendor the libraries they use.</p><h3>Stack</h3>
+<ul class="tags plain-tags"><li>JavaScript</li><li>WebHID</li><li>WebUSB</li><li>three.js</li><li>Flight simulation</li></ul></section>
+
+</article>
+</main>
+<footer class="foot">
+<div class="wrap">
+<p>Written and built by Lewis Moten. Project images are the social previews from each project's repository. <a href="../../feed.xml">Posts feed</a></p>
+</div>
+</footer>
+<script src="../../theme.js" defer></script>
+</body>
+</html>

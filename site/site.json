@@ -153,5 +153,87 @@
   "hosted": {
     "https://lewismoten.github.io/GameMaker-SandboxEdition/": "https://game-maker.games.lewismoten.com/",
     "http://lewismoten.github.io/GameMaker-SandboxEdition/": "https://game-maker.games.lewismoten.com/"
+  },
+  "redirects": {
+    "/projects/avioweave-instrument-panel/": {
+      "title": "AvioWeave Flight Instrument Panel",
+      "to": "https://lewismoten.github.io/avioweave/#avioweave-instrument-panel"
+    },
+    "/projects/avioweave-multi-panel/": {
+      "title": "AvioWeave Multi Panel",
+      "to": "https://lewismoten.github.io/avioweave/#avioweave-multi-panel"
+    },
+    "/projects/avioweave-radio-panel/": {
+      "title": "AvioWeave Radio Panel",
+      "to": "https://lewismoten.github.io/avioweave/#avioweave-radio-panel"
+    },
+    "/projects/avioweave-switch-panel/": {
+      "title": "AvioWeave Switch Panel",
+      "to": "https://lewismoten.github.io/avioweave/#avioweave-switch-panel"
+    },
+    "/projects/avioweave-throttle-quadrant/": {
+      "title": "AvioWeave Throttle Quadrant",
+      "to": "https://lewismoten.github.io/avioweave/#avioweave-throttle-quadrant"
+    },
+    "/projects/avioweave-power-levers/": {
+      "title": "AvioWeave Power Levers",
+      "to": "https://lewismoten.github.io/avioweave/#avioweave-power-levers"
+    },
+    "/projects/avioweave-usb-tester/": {
+      "title": "AvioWeave USB Tester",
+      "to": "https://lewismoten.github.io/avioweave/#avioweave-usb-tester"
+    },
+    "/projects/avioweave-knob/": {
+      "title": "AvioWeave Knob",
+      "to": "https://lewismoten.github.io/avioweave/#avioweave-knob"
+    },
+    "/projects/avioweave-rudder-pedals/": {
+      "title": "AvioWeave Rudder Pedals",
+      "to": "https://lewismoten.github.io/avioweave/#avioweave-rudder-pedals"
+    },
+    "/projects/avioweave-yoke/": {
+      "title": "AvioWeave Yoke",
+      "to": "https://lewismoten.github.io/avioweave/#avioweave-yoke"
+    },
+    "/projects/avioweave-hangar/": {
+      "title": "AvioWeave Hangar",
+      "to": "https://lewismoten.github.io/avioweave/#avioweave-hangar"
+    },
+    "/projects/avioweave-people/": {
+      "title": "AvioWeave People",
+      "to": "https://lewismoten.github.io/avioweave/#avioweave-people"
+    },
+    "/projects/avioweave-liveries/": {
+      "title": "AvioWeave Liveries",
+      "to": "https://lewismoten.github.io/avioweave/#avioweave-liveries"
+    },
+    "/projects/avioweave-hotas/": {
+      "title": "AvioWeave HOTAS",
+      "to": "https://lewismoten.github.io/avioweave/#avioweave-hotas"
+    },
+    "/projects/avioweave-cockpit/": {
+      "title": "AvioWeave Cockpit",
+      "to": "https://lewismoten.github.io/avioweave/#avioweave-cockpit"
+    },
+    "/projects/avioweave-cockpit-designer/": {
+      "title": "AvioWeave Cockpit Designer",
+      "to": "https://lewismoten.github.io/avioweave/#avioweave-cockpit-designer"
+    },
+    "/projects/avioweave-ground-school/": {
+      "title": "AvioWeave Ground School",
+      "to": "https://lewismoten.github.io/avioweave/#avioweave-ground-school"
+    },
+    "/projects/avioweave-radio-chatter/": {
+      "title": "AvioWeave Radio Chatter",
+      "to": "https://lewismoten.github.io/avioweave/#avioweave-radio-chatter"
+    },
+    "/projects/avioweave-sim/": {
+      "title": "AvioWeave Sim",
+      "to": "https://lewismoten.github.io/avioweave/#avioweave-sim"
+    },
+    "/projects/avioweave-terrain/": {
+      "title": "AvioWeave Terrain",
+      "to": "https://lewismoten.github.io/avioweave/#avioweave-terrain"
+    }
   }
 }

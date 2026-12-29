@@ -3,67 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AvioWeave Knob: Two stacked USB knobs and a button, read from the browser | Lewis Moten</title>
-<meta name="description" content="A zero-dependency JavaScript library that reads a USB box of two knobs stacked on the same center and a push button straight from a web page over WebUSB. Nothing about it says airplanes, so it works for just about anything: video scrubbing, volume, zoom or games.">
-<link rel="canonical" href="https://github.lewismoten.com/projects/avioweave-knob/">
-
-<meta property="og:type" content="article">
-<meta property="og:site_name" content="Lewis Moten">
-<meta property="og:title" content="AvioWeave Knob: Two stacked USB knobs and a button, read from the browser | Lewis Moten">
-<meta property="og:description" content="A zero-dependency JavaScript library that reads a USB box of two knobs stacked on the same center and a push button straight from a web page over WebUSB. Nothing about it says airplanes, so it works for just about anything: video scrubbing, volume, zoom or games.">
-<meta property="og:url" content="https://github.lewismoten.com/projects/avioweave-knob/">
-<meta property="og:image" content="https://github.lewismoten.com/img/projects/avioweave-knob.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="AvioWeave Knob: Two stacked USB knobs and a button, read from the browser | Lewis Moten">
-<meta name="twitter:description" content="A zero-dependency JavaScript library that reads a USB box of two knobs stacked on the same center and a push button straight from a web page over WebUSB. Nothing about it says airplanes, so it works for just about anything: video scrubbing, volume, zoom or games.">
-<meta name="twitter:image" content="https://github.lewismoten.com/img/projects/avioweave-knob.jpg">
-<link rel="alternate" type="application/atom+xml" title="Lewis Moten posts" href="../../feed.xml">
-<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
-<link rel="stylesheet" href="../../style.css">
+<title>AvioWeave Knob has moved</title>
+<link rel="canonical" href="https://lewismoten.github.io/avioweave/#avioweave-knob">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=https://lewismoten.github.io/avioweave/#avioweave-knob">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="top">
-<div class="wrap bar">
-<a class="brand" href="../../index.html">Lewis Moten</a>
-<nav aria-label="Main">
-<ul>
-<li><a href="../../index.html">Home</a></li>
-<li><a href="../../projects/index.html" aria-current="page">Projects</a></li>
-<li><a href="../../archive/index.html">Archive</a></li>
-<li><a href="../../posts/index.html">Posts</a></li>
-<li><a href="../../about/index.html">About</a></li>
-</ul>
-</nav>
-<button class="theme" type="button" id="theme" hidden>Theme</button>
-</div>
-</header>
-<main id="main" class="wrap" tabindex="-1">
-<nav aria-label="Breadcrumb" class="crumb"><a href="../../projects/index.html">Projects</a> / Airplane Simulator Devices</nav>
-<article class="project">
-<h1>AvioWeave Knob</h1>
-<p class="sub">Two stacked USB knobs and a button, read from the browser</p>
-<img class="hero-img" src="../../img/projects/avioweave-knob.jpg" alt="AvioWeave Knob: From browser to cockpit. A black box with two stacked knobs and a USB-C port." width="640" height="320" decoding="async" fetchpriority="high">
-<p class="lede">A zero-dependency JavaScript library that reads a USB box of two knobs stacked on the same center and a push button straight from a web page over WebUSB. Nothing about it says airplanes, so it works for just about anything: video scrubbing, volume, zoom or games.</p>
-<p class="links"><a class="btn" href="https://lewismoten.github.io/avioweave-knob/">Live demo</a> <a class="btn" href="https://github.com/lewismoten/avioweave-knob">Source</a></p>
-<nav class="toc" aria-label="On this page"><a href="#executive-summary">Executive summary</a> · <a href="#technical-overview">Technical overview</a></nav>
-<section class="part" id="executive-summary"><h2>Executive summary</h2>
-<h3>Why it exists</h3><p>My Sim Innovations Knobster V2 only worked with the maker's software. It is two endless knobs stacked on the same center, the top one also a push button. The knob itself is generic: it knows nothing about airplanes, so a page can use it for video scrubbing, volume, zoom or games.</p>
-<h3>Outcome</h3><p>On a real Knobster V2, in Chrome on macOS: the knob answers the start-up hello; turning the top knob and the bottom knob both ways registers, one event per click; the button press and release register; one set-up round kept it reporting for minutes, with no repeats needed; a full turn is 16 clicks. It works in the browser with the library's own Connect knob page.</p>
-<h3>My role</h3><p>Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.</p></section>
-<section class="part" id="technical-overview"><h2>Technical overview</h2>
-<h3>How it works</h3><p>An MIT library: click Connect knob, pick the knob, and the page gets plain turn, press and release events plus the knob's channel letter. A GitHub Pages demo counts clicks and turns a picture of the knobs, with a pretend knob when none is plugged in. Plain JavaScript, no dependencies, no build step.</p>
-<h3>Hard parts</h3><p>The knob is not a HID device, so it is read with WebUSB, and it stays silent until the computer says hello and tells it which pins are dials and which is the button. The start-up bytes come from facts in the maker's freely licensed library, whose README says &quot;You can use this software as you please.&quot;</p><h3>Stack</h3>
-<ul class="tags plain-tags"><li>JavaScript</li><li>WebUSB</li><li>Flight simulation</li><li>Hardware</li></ul></section>
-
-</article>
-</main>
-<footer class="foot">
-<div class="wrap">
-<p>Written and built by Lewis Moten. Project images are the social previews from each project's repository. <a href="../../feed.xml">Posts feed</a></p>
-</div>
-</footer>
-<script src="../../theme.js" defer></script>
+<p>AvioWeave Knob has moved to <a href="https://lewismoten.github.io/avioweave/#avioweave-knob">https://lewismoten.github.io/avioweave/#avioweave-knob</a>.</p>
 </body>
 </html>

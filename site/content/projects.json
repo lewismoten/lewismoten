@@ -409,23 +409,37 @@
       "results": "Early days. The first entry is corgi on Chatterbox Turbo's default voice: ten spellings, 30 takes, and of the takes a person listened to, only \"corggy\" sounded right. Data is CC BY 4.0."
     },
     {
-      "slug": "avioweave-instrument-panel",
-      "title": "AvioWeave Flight Instrument Panel",
-      "subtitle": "A USB cockpit gauge screen driven from the browser",
+      "slug": "avioweave",
+      "title": "AvioWeave",
+      "subtitle": "Small open-source libraries for flight simulation in the browser",
       "group": "Airplane Simulator Devices",
       "featured": false,
-      "pitch": "A zero-dependency JavaScript library that draws on a USB flight instrument panel and reads its buttons and knobs straight from a web page, with no driver or desktop software.",
+      "pitch": "A family of 20 small, reusable open-source repositories for flight simulation in the browser: USB cockpit hardware over WebHID and WebUSB, flight instruments, 3D aircraft and people, a sim of a real US county, and a free ground school.",
       "tags": [
         "JavaScript",
-        "WebUSB",
         "WebHID",
-        "Flight simulation",
-        "Hardware"
+        "WebUSB",
+        "three.js",
+        "Flight simulation"
       ],
-      "alt": "AvioWeave Flight Instrument Panel: From browser to cockpit. A flight instrument panel showing an attitude indicator, with lit buttons and two knobs.",
+      "alt": "AvioWeave: 20 small open-source pieces for flight simulation in the browser. A grid of the project previews: the sim, terrain, aircraft, paint schemes, people, cockpit gauges, USB panels, a yoke, pedals and a HOTAS.",
       "links": {
-        "demo": "https://lewismoten.github.io/avioweave-instrument-panel/",
-        "source": "https://github.com/lewismoten/avioweave-instrument-panel",
+        "demo": "https://lewismoten.github.io/avioweave-sim/",
+        "source": "https://github.com/lewismoten/avioweave",
+        "other": [
+          {
+            "label": "All AvioWeave libraries",
+            "url": "https://lewismoten.github.io/avioweave/"
+          },
+          {
+            "label": "Ground School",
+            "url": "https://lewismoten.github.io/avioweave-ground-school/"
+          },
+          {
+            "label": "Cockpit gauges",
+            "url": "https://lewismoten.github.io/avioweave-cockpit/"
+          }
+        ],
         "video": [
           {
             "label": "Real Cockpit Gauges, Running in a Web Browser on a Mac",
@@ -433,479 +447,11 @@
           }
         ]
       },
-      "role": "Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.",
-      "problem": "My flight instrument panels only worked with the maker's Windows software. The panel itself is simple: a 320 x 240 color screen, six lit buttons, two lit arrow buttons and two knobs, with nothing drawn on board.",
-      "built": "An MIT library using WebUSB for the screen and WebHID for the buttons and knobs. The page draws any canvas onto the panel, sends only changed pictures, and lights the button LEDs. One Connect click sets up a panel. A flyable airplane demo runs on GitHub Pages and works with pretend panels when none is plugged in.",
-      "hard": "Chrome lists every panel's buttons under the same name, with no serial number, in a changing order. So with several panels, each screen shows a big number, you turn a knob until that panel's own screen says TARGET, then press any button. It is tested with up to 18 pretend panels. Everything comes from public documentation and open-source projects, with no reverse engineering.",
-      "results": "Works on macOS in Chrome with two real panels (model J-U0008) at once: custom pictures, all buttons, both knobs and the LEDs. Windows and Linux are not tested on hardware yet.",
-      "made": "I didn't write a line of code. I told an AI agent what didn't look right on the real panels until it did."
-    },
-    {
-      "slug": "avioweave-multi-panel",
-      "title": "AvioWeave Multi Panel",
-      "subtitle": "A USB autopilot panel read and lit from the browser",
-      "group": "Airplane Simulator Devices",
-      "featured": false,
-      "pitch": "A zero-dependency JavaScript library that reads a USB autopilot multi panel's selector, knob, buttons and levers and drives its digits and button lights straight from a web page, with no driver or desktop software.",
-      "tags": [
-        "JavaScript",
-        "WebHID",
-        "Flight simulation",
-        "Hardware"
-      ],
-      "alt": "AvioWeave Multi Panel: From browser to cockpit. An autopilot panel showing ALT 12000 and VS 00800 in red digits, with a mode dial, a knob, lit AP, HDG and ALT buttons, an auto throttle switch, a flaps lever and a pitch trim wheel.",
-      "links": {
-        "demo": "https://lewismoten.github.io/avioweave-multi-panel/",
-        "source": "https://github.com/lewismoten/avioweave-multi-panel"
-      },
-      "role": "Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.",
-      "problem": "My autopilot multi panel only worked with the maker's software. The panel itself is simple: a five-position mode dial, a knob, eight lit buttons, an auto throttle switch, a flaps lever, a trim wheel, and two rows of red digits. It knows nothing about autopilots.",
-      "built": "An MIT library using WebHID: one Connect click opens a complete panel, events report every control, and the page sets the digits and button lights. A pretend autopilot demo runs on GitHub Pages, with a clickable picture of the panel when none is plugged in, and a Display lab for sending any raw bytes to a real panel.",
-      "hard": "The public notes disagreed on details, so I tested on the real panel with the Display lab: only the last hex digit of each byte counts, the minus sign works on the bottom row only, and the ALT/VS letters can be switched off but not chosen. Reading the panel's own report descriptor showed there is no hidden mode, and asking it for its feature report returns the dial position, so the page knows the selector before anything is touched. No reverse engineering.",
-      "results": "Works on macOS in Chrome with a real panel: the selector, knob, all eight buttons, the switch, lever and trim wheel, the button lights, the digits, and the selector read on connect and again after reconnecting. Windows and Linux are not tested on hardware yet."
-    },
-    {
-      "slug": "avioweave-radio-panel",
-      "title": "AvioWeave Radio Panel",
-      "subtitle": "A USB radio panel read and lit from the browser",
-      "group": "Airplane Simulator Devices",
-      "featured": false,
-      "pitch": "A zero-dependency JavaScript library that reads a USB flight simulator radio panel's two mode selectors, two double tuning knobs and swap buttons, and sets its four windows of red digits straight from a web page, with no driver or desktop software.",
-      "tags": [
-        "JavaScript",
-        "WebHID",
-        "Flight simulation",
-        "Hardware"
-      ],
-      "alt": "AvioWeave Radio Panel: From browser to cockpit. A two-row radio panel showing 118.50 and 124.75 on top and 110.30 and 113.90 below in red digits, with a mode selector for COM1 to XPDR on each row, swap buttons and tuning knobs.",
-      "links": {
-        "demo": "https://lewismoten.github.io/avioweave-radio-panel/",
-        "source": "https://github.com/lewismoten/avioweave-radio-panel"
-      },
-      "role": "Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.",
-      "problem": "My radio panel only worked with the maker's software. It has two rows, each with a seven-position selector (COM1, COM2, NAV1, NAV2, ADF, DME, XPDR), a double knob, a swap button and two five-digit windows, but it knows nothing about radios: it only reports clicks.",
-      "built": "An MIT library using WebHID: one Connect click opens a complete panel, events report every selector, knob click and button, and the page sets all four windows including decimal points. A pretend radio stack demo runs on GitHub Pages using real aviation bands, with a clickable picture of the panel, a guide showing which window each knob changes, and a Display lab for sending raw bytes to a real panel.",
-      "hard": "The public notes disagreed on details and none printed the panel's report descriptor, so I tested on the real panel with the Display lab: only the low hex digit of each byte shows, D adds the decimal point and E makes a dash in every window, and the panel's own descriptor shows 14 extra output bits that do nothing visible. Asking it for its feature report returns the selector positions, so the page knows both selectors before anything is touched. No reverse engineering.",
-      "results": "Works on macOS in Chrome with a real panel: both selectors, both knobs, the swap buttons, all four windows with decimal points and dashes, and the selectors read on connect. Windows and Linux are not tested on hardware yet."
-    },
-    {
-      "slug": "avioweave-switch-panel",
-      "title": "AvioWeave Switch Panel",
-      "subtitle": "A USB switch panel read and lit from the browser",
-      "group": "Airplane Simulator Devices",
-      "featured": false,
-      "pitch": "A zero-dependency JavaScript library that reads a USB flight simulator switch panel's 13 switches, magneto knob and gear lever and sets its three landing gear lights straight from a web page, with no driver or desktop software.",
-      "tags": [
-        "JavaScript",
-        "WebHID",
-        "Flight simulation",
-        "Hardware",
-        "three.js"
-      ],
-      "alt": "AvioWeave Switch Panel: From browser to cockpit. A switch panel with a magneto knob marked OFF, R, L, BOTH and START, red BAT and ALT switches among 13 toggle switches, three green landing gear lights in a triangle and a gear lever between GEAR UP and GEAR DOWN.",
-      "links": {
-        "demo": "https://lewismoten.github.io/avioweave-switch-panel/",
-        "source": "https://github.com/lewismoten/avioweave-switch-panel"
-      },
-      "role": "Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.",
-      "problem": "The panel only worked with the maker's software. It has 13 switches (battery, alternator, avionics, fuel pump, de-ice, pitot heat, cowl flaps and six lights), a magneto and starter knob, a gear lever and three gear lights that show red, green, yellow (both) or off.",
-      "built": "An MIT WebHID library: events report every switch, the knob and the lever; the page sets each gear light. The demo's 3D airplane follows the switches: the gear retracts into the wing, PANEL and AVIONICS light the cabin, TAXI and LANDING cast beams and the cowl flaps open. A BAT, ALT and FUEL PUMP gauge dashboard and a plain-words magneto explanation sit beside it.",
-      "hard": "On macOS Chrome through a USB-C hub, reading the panel's feature report back wedged every later light write until a replug. So the library never reads it by itself, sends one 1-byte feature write at a time, and the demo offers a **Reconnect** button.",
-      "results": "On a real panel (macOS, Chrome, USB-C hub): switches move the picture, the magneto reads correctly after an L/R fix, and gear lights go green at connect. The gear lever reads the right way: lowered, the lights go red, then green; raised, red, then off. Writing `07` turns all three green; N green plus N red shows yellow. Identify blinks the nose light yellow for about 3 seconds. The lights are very bright. Windows and Linux are untested on hardware."
-    },
-    {
-      "slug": "avioweave-throttle-quadrant",
-      "title": "AvioWeave Throttle Quadrant",
-      "subtitle": "A USB throttle quadrant read and lit from the browser",
-      "group": "Airplane Simulator Devices",
-      "featured": false,
-      "pitch": "A zero-dependency JavaScript library that reads a USB flight simulator throttle quadrant's six levers, autopilot controls, gear and flaps levers, trim wheel and seven switches, and sets its autopilot, gear and warning lights straight from a web page, with no driver or desktop software.",
-      "tags": [
-        "JavaScript",
-        "WebHID",
-        "Flight simulation",
-        "Hardware",
-        "three.js"
-      ],
-      "alt": "AvioWeave Throttle Quadrant: From browser to cockpit. A throttle quadrant with six levers in black, blue and red, a row of autopilot buttons between two knobs, three green gear lights in a triangle, a gear lever and a trim wheel.",
-      "links": {
-        "demo": "https://lewismoten.github.io/avioweave-throttle-quadrant/",
-        "source": "https://github.com/lewismoten/avioweave-throttle-quadrant"
-      },
-      "role": "Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.",
-      "problem": "My throttle quadrant only worked with the maker's software. It has six levers, an autopilot strip with a selector and knob, gear and flaps levers, a trim wheel, seven toggle switches, and 25 lights: eight autopilot buttons, three gear lights and 14 warning lights.",
-      "built": "An MIT library using WebHID, with a Gamepad API fallback. It decodes input from the device's own HID report descriptor instead of guessed bytes, and sets every light with one feature report. The one-screen demo flies a pretend airplane: a clickable picture of the quadrant, an on-screen autopilot display, warning lights with a plain-words reason, and a 3D airplane whose gear, flaps, trim tab and propeller follow the controls.",
-      "hard": "Handle buttons depend on which handle sits in which slot, and the sources disagreed. Moving one go-around handle slot to slot settled it: slots 1 to 5 report #29, #9, #10, #11 and #12; slot 6 has no contacts. Bridging the third contact in slots 2 to 4 gave #29, #30 and #48. No reverse engineering.",
-      "results": "Tested on model HC003042 with macOS and Chrome: the chooser connects with no driver; each lever drives its own pictured lever (forward = 100%) and registers past its detent; handle buttons work in slots 1 to 5; knob clicks register; all 25 lights and the seven switches respond, and switch positions are right on connect. Windows and Linux are untested on hardware."
-    },
-    {
-      "slug": "avioweave-power-levers",
-      "title": "AvioWeave Power Levers",
-      "subtitle": "A USB engine lever box read from the browser",
-      "group": "Airplane Simulator Devices",
-      "featured": false,
-      "pitch": "A zero-dependency JavaScript library that reads a USB box of three push-pull engine levers, a trim wheel and a flaps switch straight from a web page, with no driver or desktop software.",
-      "tags": [
-        "JavaScript",
-        "WebHID",
-        "Flight simulation",
-        "Hardware"
-      ],
-      "alt": "AvioWeave Power Levers: From browser to cockpit. A black lever box with three push-pull handles in black, blue and red, a white flaps paddle switch and a tall housing for the trim wheel.",
-      "links": {
-        "demo": "https://lewismoten.github.io/avioweave-power-levers/",
-        "source": "https://github.com/lewismoten/avioweave-power-levers"
-      },
-      "role": "Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.",
-      "problem": "A small hand-built lever box has three push-pull handles (black, blue and red; by the usual color code throttle, propeller and mixture, unconfirmed for this unit), a trim wheel and a flaps switch. To the computer it is a plain USB game controller sending numbers.",
-      "built": "An MIT library using WebHID, with a Gamepad API fallback. It reads the layout the device describes and turns reports into lever and flaps events through a mapping table you can edit or teach, with calibration and a flip per control. It only reads; nothing is sent to the device. The demo draws the box and shows every raw report.",
-      "hard": "The board sends a report about every millisecond, even at rest. So the library ignores repeated reports, fires an event only when a value really changes, and the demo redraws at most once per animation frame.",
-      "results": "On the real board, with Chrome on macOS: it is found and read; each handle moves its own lever in the picture, pushing forward reads higher, and each lever's 0% matches its pulled-back stop. The trim wheel reads its full range (slid down = 100%, slid up = 0%); wheel down = nose up by default, and it can be flipped. Flaps up is button 2 and flaps down is button 4. In Lewis's words: \"very responsive, and i can pull multiple levers at the same time.\" Windows and Linux are untested."
-    },
-    {
-      "slug": "avioweave-usb-tester",
-      "title": "AvioWeave USB Tester",
-      "subtitle": "A web page for finding out what an unknown USB device says",
-      "group": "Airplane Simulator Devices",
-      "featured": false,
-      "pitch": "A browser workbench for an unknown USB device: it reads how the device describes itself and shows exactly what it sends when you press, turn or move things on it.",
-      "tags": [
-        "JavaScript",
-        "WebHID",
-        "WebUSB",
-        "Gamepad API",
-        "Web Serial",
-        "Hardware"
-      ],
-      "alt": "AvioWeave USB Tester: From browser to cockpit. A USB plug in front of a browser window with WebHID, WebUSB, Gamepad and Web Serial tabs over a grid of hex bytes.",
-      "links": {
-        "demo": "https://lewismoten.github.io/avioweave-usb-tester/",
-        "source": "https://github.com/lewismoten/avioweave-usb-tester"
-      },
-      "role": "Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers; this is the workbench the rest are built on.",
-      "problem": "Before a library can read a flight simulator device, someone has to learn what the device is and what its bytes mean. Without public documentation that usually takes desktop tools and guesswork.",
-      "built": "One page with four tabs, one per way a web page can reach USB hardware: WebHID, WebUSB, Gamepad and Web Serial. The WebHID tab reads the device's own report description and shows each raw report with changed bytes highlighted, the decoded fields and a bit view. A session log and Copy report gather everything as plain text. Pretend devices let anyone try it without hardware. Plain JavaScript, no dependencies, no build step.",
-      "hard": "The lever box sends a report about every millisecond, even at rest, which buried the log. I asked for an \"Only list changed fields\" option that skips reports that change nothing; it shipped in version 0.1.1.",
-      "results": "On macOS with Chrome, used on an unknown lever box: it showed up as \"FlightSimStuff Controller\", and its description was read as buttons plus five 16-bit axes from 0 to 1023. Moving each control showed which bytes each lever, the trim wheel and the flaps switch change. That mapping became the AvioWeave Power Levers library. The WebUSB, Gamepad and Web Serial tabs are not yet tested on real hardware."
-    },
-    {
-      "slug": "avioweave-knob",
-      "title": "AvioWeave Knob",
-      "subtitle": "Two stacked USB knobs and a button, read from the browser",
-      "group": "Airplane Simulator Devices",
-      "featured": false,
-      "pitch": "A zero-dependency JavaScript library that reads a USB box of two knobs stacked on the same center and a push button straight from a web page over WebUSB. Nothing about it says airplanes, so it works for just about anything: video scrubbing, volume, zoom or games.",
-      "tags": [
-        "JavaScript",
-        "WebUSB",
-        "Flight simulation",
-        "Hardware"
-      ],
-      "alt": "AvioWeave Knob: From browser to cockpit. A black box with two stacked knobs and a USB-C port.",
-      "links": {
-        "demo": "https://lewismoten.github.io/avioweave-knob/",
-        "source": "https://github.com/lewismoten/avioweave-knob"
-      },
-      "role": "Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.",
-      "problem": "My Sim Innovations Knobster V2 only worked with the maker's software. It is two endless knobs stacked on the same center, the top one also a push button. The knob itself is generic: it knows nothing about airplanes, so a page can use it for video scrubbing, volume, zoom or games.",
-      "built": "An MIT library: click Connect knob, pick the knob, and the page gets plain turn, press and release events plus the knob's channel letter. A GitHub Pages demo counts clicks and turns a picture of the knobs, with a pretend knob when none is plugged in. Plain JavaScript, no dependencies, no build step.",
-      "hard": "The knob is not a HID device, so it is read with WebUSB, and it stays silent until the computer says hello and tells it which pins are dials and which is the button. The start-up bytes come from facts in the maker's freely licensed library, whose README says \"You can use this software as you please.\"",
-      "results": "On a real Knobster V2, in Chrome on macOS: the knob answers the start-up hello; turning the top knob and the bottom knob both ways registers, one event per click; the button press and release register; one set-up round kept it reporting for minutes, with no repeats needed; a full turn is 16 clicks. It works in the browser with the library's own Connect knob page."
-    },
-    {
-      "slug": "avioweave-rudder-pedals",
-      "title": "AvioWeave Rudder Pedals",
-      "subtitle": "USB rudder pedals with toe brakes, read from the browser",
-      "group": "Airplane Simulator Devices",
-      "featured": false,
-      "pitch": "A zero-dependency JavaScript library that reads USB rudder pedals with toe brakes straight from a web page, as one rudder value and two brake values, with no driver or desktop software.",
-      "tags": [
-        "JavaScript",
-        "WebHID",
-        "Flight simulation",
-        "Hardware"
-      ],
-      "alt": "AvioWeave Rudder Pedals: From browser to cockpit. A pair of black rudder pedals with ribbed foot plates and heel rests on a wide base, with a silver tension dial between them.",
-      "links": {
-        "demo": "https://lewismoten.github.io/avioweave-rudder-pedals/",
-        "source": "https://github.com/lewismoten/avioweave-rudder-pedals"
-      },
-      "role": "Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.",
-      "problem": "My rudder pedals (USB id 06A3:0763) steer with the feet: push one pedal and the other comes back, and pressing the top of a pedal works that side's toe brake. To the computer they are a plain USB game controller sending three numbers.",
-      "built": "An MIT library using WebHID, with a Gamepad API fallback. It turns each report into rudder from -1 to +1 and two brakes from 0 to 1, sends change events, handles unplugging and has step-by-step calibration. It only reads; nothing is sent to the pedals. The demo moves a 3D airplane's rudder and nose wheel, with pretend pedals when none are plugged in.",
-      "hard": "The three numbers are packed into three bytes, least significant bit first, so two of them cross byte borders. And the pedals report only when something moves, so anything timed, like calibration's hold still, is measured from the last report.",
-      "results": "On the real pedals, with Chrome on macOS: the right pedal turns the nose wheel and rudder right, the left pedal left. The rudder (Rz) reads 0 with the left pedal fully forward, 256 at center and 511 with the right pedal fully forward. Both toe brakes swept their full travel: the left (X) and right (Y) each read 0 to 127. The pedals report only on change. Windows, Linux and the Gamepad API path are untested."
-    },
-    {
-      "slug": "avioweave-yoke",
-      "title": "AvioWeave Yoke",
-      "subtitle": "A USB flight yoke with switches and a key, read from the browser",
-      "group": "Airplane Simulator Devices",
-      "featured": false,
-      "pitch": "A zero-dependency JavaScript library that reads a USB flight yoke straight from a web page: roll, pitch, the hat switch, the grip buttons, the master, avionics and light switches, and the ignition key.",
-      "tags": [
-        "JavaScript",
-        "WebHID",
-        "Flight simulation",
-        "Hardware"
-      ],
-      "alt": "AvioWeave Yoke: From browser to cockpit. A black flight yoke with two handles, a hat switch and a red button on top, and a red panel of rocker switches and an ignition key marked OFF, R, L, BOTH and START.",
-      "links": {
-        "demo": "https://lewismoten.github.io/avioweave-yoke/",
-        "source": "https://github.com/lewismoten/avioweave-yoke"
-      },
-      "role": "Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.",
-      "problem": "My flight yoke (USB id 294B:1900) turns to roll and slides to pitch, with a hat switch and buttons on its handles, a row of master, avionics and light switches, and an ignition key. To the computer it is a plain USB game controller.",
-      "built": "An MIT library using WebHID, with a Gamepad API fallback. It turns reports into roll and pitch from -1 to +1, a hat direction, switch states and a magneto position, with calibration, a response curve, a dead zone and smoothing. It only reads; nothing is sent to the yoke. The demo flies a pretend airplane and works without a yoke.",
-      "hard": "The yoke has no motor, so software cannot make it heavier. Instead the library changes how its movement reaches the airplane, scaling travel down with a pretend airspeed. Each switch is also two buttons, one held while up and one while down.",
-      "results": "On the real yoke, with Chrome on macOS: roll reads 0 fully left, 1023 fully right and 511 at center; pitch reads 0 pushed in and 1023 pulled out. The hat registers all 8 directions and center. Every grip button, trigger, switch and key position was confirmed by name, all 35: grips 1-12, switch on/off pairs 13-30, ignition key 31-35. The switch panel and key sit on the base and do not turn with the handles. Windows, Linux and the Gamepad API path are untested."
-    },
-    {
-      "slug": "avioweave-hangar",
-      "title": "AvioWeave Hangar",
-      "subtitle": "3D aircraft models for browser games, in three levels of detail",
-      "group": "Airplane Simulator Devices",
-      "featured": false,
-      "pitch": "Original 3D vehicle models for three.js games and demos: a light airplane, a helicopter and a paraglider, each in three levels of detail on one shared paint system.",
-      "tags": [
-        "JavaScript",
-        "three.js",
-        "3D",
-        "Flight simulation",
-        "WebGL"
-      ],
-      "alt": "AvioWeave Hangar: From browser to cockpit. A white and blue low-wing light airplane with a bubble canopy, parked in front of a lit hangar.",
-      "links": {
-        "demo": "https://lewismoten.github.io/avioweave-hangar/",
-        "source": "https://github.com/lewismoten/avioweave-hangar"
-      },
-      "role": "Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.",
-      "problem": "My browser cockpit demos needed aircraft to show what the switches and levers do, and I wanted models anyone could drop into their own games without borrowing a real maker's designs.",
-      "built": "An MIT library of plain JavaScript modules with no build step; three.js is the only dependency. Needle is a light airplane with a sliding bubble canopy, retractable gear, every outside light and inflating de-ice boots. Whorl is a helicopter with a searchlight and doors. Bobbin is a paraglider with an optional paramotor. All three are built from code, share one paint system and drive from the same state object. A keyboard demo runs on GitHub Pages. Next up: a livery picker linked to a separate liveries gallery, a hot-air balloon and a blimp.",
-      "hard": "Each model comes in three levels of detail that switch with camera distance, and every level keeps the paint and moving parts. A realistic Sim mode shows only what a real aircraft shows, while Demo mode adds glows and exaggerated surface swings to explain what each switch does.",
-      "results": "I reviewed Needle in the browser and love it: very good progress, and the canopy looks slick. Published with a live demo and 76 passing unit tests."
-    },
-    {
-      "slug": "avioweave-people",
-      "title": "AvioWeave People",
-      "subtitle": "Rigged 3D characters for browser games and flight demos",
-      "group": "Airplane Simulator Devices",
-      "featured": false,
-      "pitch": "Three.js characters for the AvioWeave family: the rigged Saucer Academy alien, plus customizable, rigged pilots, workers and seeded crowds on one shared body.",
-      "tags": [
-        "JavaScript",
-        "three.js",
-        "3D",
-        "Character rigging",
-        "WebGL"
-      ],
-      "alt": "AvioWeave People: From browser to cockpit. The Saucer Academy alien waving between a pilot and a ground-crew worker.",
-      "links": {
-        "demo": "https://lewismoten.github.io/avioweave-people/",
-        "source": "https://github.com/lewismoten/avioweave-people"
-      },
-      "role": "Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.",
-      "problem": "My aircraft models and flight lessons needed someone in the seat, and I wanted characters anyone could drop into their own three.js games without licensing a stock rig.",
-      "built": "An MIT library of plain JavaScript modules; three.js is the only dependency. The Saucer Academy alien is a chibi pilot with a VRM 1.0 rig, 69 face shapes, eyes that aim, spring antennae and eight hand-keyed clips, and it flies the saucer in AvioWeave Hangar and Ground School. A pilot and a ground-crew worker share one body with 83 shape sliders, so any clothing item fits anyone, and a random person comes from a shareable seed. Release 0.3.0 rigs them with the same skeleton naming, fingers included, and adds idle, walk, wave and sit clips.",
-      "hard": "A cartoon face has to stay clean in every pose. Scripted checks prove the eyes turn as one rigid ball, the lids never dip into the eyeball, and the cuffs and tongue never pass through the skin in any clip. On the humans, the skeleton refits itself to every slider mix so tall, short, heavy and slim bodies bend at their own joints, and soft tissue jiggles by body fat: a heavy belly bounces while a muscular body stays firm.",
-      "results": "Released as v0.3.0 with a live demo, including a heavy versus muscular walking comparison, plus unit and browser tests. The alien already pilots the saucer in two other AvioWeave projects."
-    },
-    {
-      "slug": "avioweave-liveries",
-      "title": "AvioWeave Liveries",
-      "subtitle": "A paint factory of recolorable aircraft designs for five vehicle types",
-      "group": "Airplane Simulator Devices",
-      "featured": false,
-      "pitch": "90 aircraft paint designs as three-color masks for airplane, helicopter, paraglider, hot-air balloon and blimp, with a gallery to pick, recolor and preview them in 3D.",
-      "tags": [
-        "JavaScript",
-        "three.js",
-        "SVG",
-        "Flight simulation",
-        "WebGL"
-      ],
-      "alt": "AvioWeave Liveries: From browser to cockpit. Three light airplanes in different paint schemes: white with red and blue stripes, navy with cyan and lime triangles, and yellow with a red lightning bolt and a checkered tail.",
-      "links": {
-        "demo": "https://lewismoten.github.io/avioweave-liveries/",
-        "source": "https://github.com/lewismoten/avioweave-liveries"
-      },
-      "role": "Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.",
-      "problem": "The AvioWeave Hangar models needed paint jobs anyone could recolor, without a separate texture for every color scheme.",
-      "built": "The paint factory for AvioWeave: 90 designs, each for five vehicle types (airplane, helicopter, paraglider, hot-air balloon and blimp). Every design is a three-color mask (primary, accent, base), so any colors can be applied. A gallery lets you pick a design, apply it, change the colors, set the registration and choose the vehicle type. Format docs, an import command and a small three.js library come with it. Designs are stored as SVG and JSON; the PNGs are built.",
-      "hard": "Each design has 21 pictures that must land on the right faces of any model: which edge is the wing tip, which side is the pilot's left, which are mirrored. The gallery previews designs on AvioWeave Hangar's real models (airplanes on the Needle), with its own smooth stand-in shapes for the other types.",
-      "results": "I reviewed the gallery: everything looks good in general for how to pick a design, apply it, change colors, ID and vehicle type. On the real plane, the patterns look much better. Next up (v0.1.2, in progress): dropping the large white registration box from the designs, so the model draws the registration itself with an optional small backing panel.",
-      "made": "Generated with ChatGPT from my Fleet design set, then turned into masks by the build."
-    },
-    {
-      "slug": "avioweave-hotas",
-      "title": "AvioWeave HOTAS",
-      "subtitle": "A flight stick and twin throttle, read from the browser",
-      "group": "Airplane Simulator Devices",
-      "featured": false,
-      "pitch": "A zero-dependency JavaScript library that reads a flight stick and twin throttle set straight from a web page: stick axes and hats, both levers, dials, switches and the mode switch, with no driver or desktop software.",
-      "tags": [
-        "JavaScript",
-        "WebHID",
-        "Flight simulation",
-        "Hardware"
-      ],
-      "alt": "AvioWeave HOTAS: From browser to cockpit. A black twin-lever throttle with toggle switches between guard bars, dials and silver hats, beside a flight stick with hats and buttons on its grip.",
-      "links": {
-        "demo": "https://lewismoten.github.io/avioweave-hotas/",
-        "source": "https://github.com/lewismoten/avioweave-hotas"
-      },
-      "role": "Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.",
-      "problem": "My stick and throttle are a hands-on-throttle-and-stick set: a flight stick for the right hand and a twin-lever throttle for the left. To the computer they are two plain USB game controllers.",
-      "built": "An MIT library using WebHID, with a Gamepad API fallback. It turns each part's reports, decoded from its own HID description, into roll, pitch, twist, lever power on the printed scale, dials, hats and named buttons, with calibration and on/off switch helpers. It only reads; nothing is sent to either part. The demo draws both parts, flies a 3D airplane and works without hardware.",
-      "hard": "The stick's fine 16-bit axes wobble on their own, so it reports constantly; a move only counts past 1% of travel. The throttle sends occasional bad reports, so a filter drops one-report all-on bytes and impossible pairs, like both ends of one switch.",
-      "results": "On the real stick and throttle, with Chrome on macOS: both connect in the browser and match the known report layouts. Buttons, the SLD slide switch and the mode switch report correctly. Dial G's direction was checked by hand. My throttle sends occasional one-byte all-on glitch reports on any hub or power; the filter was tested against those real frames. I reviewed my corrections to the drawings' layout on screen. Button actions in the demo, the 3D view, the stick's hat directions, Windows, Linux and the Gamepad API path are not confirmed yet."
-    },
-    {
-      "slug": "avioweave-cockpit",
-      "title": "AvioWeave Cockpit",
-      "subtitle": "A dashboard of flight instruments drawn in the browser",
-      "group": "Airplane Simulator Devices",
-      "featured": false,
-      "pitch": "A zero-dependency JavaScript library that draws a dashboard of flight instruments in a web page: pick the gauges and layout in a small JSON config, feed it plain numbers, and the needles move.",
-      "tags": [
-        "JavaScript",
-        "Canvas",
-        "Flight simulation",
-        "Data visualization"
-      ],
-      "alt": "AvioWeave Cockpit: From browser to cockpit. A dark instrument panel with a six pack of round flight gauges, radio and autopilot displays, a row of engine gauges, switches, warning lights and a gear handle.",
-      "links": {
-        "demo": "https://lewismoten.github.io/avioweave-cockpit/",
-        "source": "https://github.com/lewismoten/avioweave-cockpit"
-      },
-      "role": "Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.",
-      "problem": "A home cockpit needs instruments to look at, not just controls to hold. This is the on-screen part: a dashboard sized and laid out freely, from a classic trainer's six pack to a glass panel, fed by any simulator's numbers.",
-      "built": "An MIT library of 29 gauges: round flight instruments, navigation, engine and electrical gauges, a switch row, an autopilot panel, a glass flight display and a moving map, with seven ready-made layouts. Many have knobs and buttons that work like the real ones. Each gauge is its own module, so a bundler keeps only what is imported. The demo runs a pretend flight from startup to shutdown beside a 3D airplane.",
-      "hard": "The instruments behave like real ones, quirks included: the heading indicator's gyro drifts and must be lined up with the magnetic compass, whose card reads backwards and shifts with electrical load. Swapping gauges by drag and drop keeps trim and gear set by the pilot.",
-      "results": "I use these gauges in my AvioWeave demos. The gauges, layouts, working controls and pretend flight are built and covered by unit and headless browser tests; I have not reviewed each gauge one by one."
-    },
-    {
-      "slug": "avioweave-cockpit-designer",
-      "title": "AvioWeave Cockpit Designer",
-      "subtitle": "Drag-and-drop dashboards with a laser-cut panel export",
-      "group": "Airplane Simulator Devices",
-      "featured": false,
-      "pitch": "A browser designer for cockpit and vehicle dashboards: drop gauges or real flight hardware on a panel, snap them into place, watch them move, and download laser cut and engrave SVGs.",
-      "tags": [
-        "JavaScript",
-        "SVG",
-        "Laser cutting",
-        "Flight simulation"
-      ],
-      "alt": "AvioWeave Cockpit Designer: From browser to cockpit. A laser cutting round instrument holes and screw holes in a wooden panel.",
-      "links": {
-        "demo": "https://lewismoten.github.io/avioweave-cockpit-designer/",
-        "source": "https://github.com/lewismoten/avioweave-cockpit-designer"
-      },
-      "role": "Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.",
-      "problem": "A real home cockpit needs a panel with a hole for every gauge and device, in the right place and at the right size. Laying that out by hand is slow, and one wrong hole wastes a sheet.",
-      "built": "An MIT web app with 59 gauges, eight AvioWeave hardware devices at real size, 15 vehicle presets, snapping, alignment and undo. It exports laser SVGs with red cut and black engrave lines, splits panels bigger than the laser bed into joined tiles, and adds a glareshield, an enclosure, nested sheets, an assembly guide and a 3D view.",
-      "hard": "Every size needs a source, so estimated hardware is drawn hatched with a measure-first warning. The designer keeps a minimum web of wood between holes, checks device bodies behind the panel for collisions, and keeps tile seams away from every cutout.",
-      "results": "I reviewed the 3D layout and the keep-out regions on screen. Nothing has been cut yet, so the laser files, joints, bent corners and hardware fit are built but not tried on a real cutter."
-    },
-    {
-      "slug": "avioweave-ground-school",
-      "title": "AvioWeave Ground School",
-      "subtitle": "Free browser study for student pilots, one course at a time",
-      "group": "Airplane Simulator Devices",
-      "featured": false,
-      "pitch": "A free ground school in the browser for student pilots: learn the radio alphabet and numbers by ear and read the six flight instruments, with more courses on the way.",
-      "tags": [
-        "JavaScript",
-        "Web Audio",
-        "Spaced repetition",
-        "Speech recognition",
-        "Flight training"
-      ],
-      "alt": "AvioWeave Ground School: From browser to cockpit. Six flight instruments, a headset, a low-wing trainer airplane on a chart with a pencil, and A Alfa and 9 Niner cards.",
-      "links": {
-        "demo": "https://lewismoten.github.io/avioweave-ground-school/",
-        "source": "https://github.com/lewismoten/avioweave-ground-school"
-      },
-      "role": "Author. Part of AvioWeave, my family of open-source browser tools for home flight simulation.",
-      "problem": "Student pilots have a lot to learn before they fly, starting with how to talk on the radio and how to read the panel. Flash cards are silent, but a radio call is heard.",
-      "built": "An MIT web app, released as v0.9.0 with nine courses. The first teaches the radio phonetic alphabet and numbers by ear: four voices recorded ahead of time with a local speech model, radio static made live in the browser, and spaced repetition, with an intro card before any item is tested. Questions are untimed and quick-fire, one key each, and **?** reveals the answer. Speak mode grades your voice and accepts the radio pronunciations. The instruments course draws the six flight instruments live, following the FAA *Pilot's Handbook of Aeronautical Knowledge*. Seven more cover the plotter and sectional chart, airport signs, airspace, VOR, radio calls, weather reports and VFR rules, with facts checked against current FAA documents. More courses are coming, toward about 20 in all.",
-      "hard": "Speech recognizers only write dictionary words, so \"fower\" comes back as \"flower\" and \"niner\" as \"minor\". Speak mode maps those sound-alikes back to the radio words and shows what each word counted as, while typed answers stay strict. Nothing is scored without a key press, so looking away is never a miss.",
-      "results": "I studied with the phonetic course, and my feedback shaped it: questions became untimed and quick-fire, with timed practice optional, and Speak mode was fixed to accept the radio words. I've also studied with the instruments course, and it works for me."
-    },
-    {
-      "slug": "avioweave-radio-chatter",
-      "title": "AvioWeave Radio Chatter",
-      "subtitle": "Believable radio traffic for a small airport in a browser sim",
-      "group": "Airplane Simulator Devices",
-      "featured": false,
-      "pitch": "A JavaScript library that writes and plays the radio traffic around a small airport with no control tower, with each place kept in a swappable location pack.",
-      "tags": [
-        "JavaScript",
-        "Web Audio",
-        "Text to speech",
-        "Phraseology",
-        "Flight simulation"
-      ],
-      "alt": "AvioWeave Radio Chatter: hear the traffic around you. A trainer plane flies over a small airfield at sunset beside a pilot's headset.",
-      "links": {
-        "demo": "https://lewismoten.github.io/avioweave-radio-chatter/",
-        "source": "https://github.com/lewismoten/avioweave-radio-chatter"
-      },
-      "role": "Author. Part of AvioWeave, my family of open-source browser tools for home flight simulation.",
-      "problem": "A flight sim feels empty when the radio is silent. At an airport with no tower, pilots announce themselves on one shared frequency, and that steady chatter is part of flying there.",
-      "built": "An MIT library with no dependencies and no build step. It schedules pilots announcing each leg of the traffic pattern, the airport office giving advice (never clearances), the automated weather recording, a radar controller handling flight following and emergencies, airspace warnings, a made-up fly-in contest, cockpit warnings fitted to the airplane, and an instructor coaching from the right seat. Voices are recorded ahead of time with a local speech model and played through a radio filter. The code holds no real place names: each airport is a location pack with its facts cited, and a fictional pack and a real example ship.",
-      "hard": "Making it sound right, not just look right in a transcript: phraseology follows the FAA's Aeronautical Information Manual, one transmission at a time per frequency with human gaps, and stale position reports are dropped. A test fails if any string from a real pack leaks into the core.",
-      "results": "Published with a live demo, unit tests and a browser test. Smoother voices, rendered a phrase at a time instead of word by word, are in progress."
-    },
-    {
-      "slug": "avioweave-sim",
-      "title": "AvioWeave Sim",
-      "subtitle": "Drive, fly and paddle a real US county built only from public data",
-      "group": "Airplane Simulator Devices",
-      "featured": false,
-      "pitch": "A browser sim where you drive, fly, ride the train or paddle a canoe across a real US county built only from public data, starting with Warren County, Virginia.",
-      "tags": [
-        "JavaScript",
-        "three.js",
-        "Python",
-        "GIS",
-        "Flight simulation"
-      ],
-      "alt": "AvioWeave Sim: explore by air, land and water. A high-wing trainer flies over mountains at sunset above a freight train on a river bridge, a canoe and a car on a bridge road.",
-      "links": {
-        "demo": "https://lewismoten.github.io/avioweave-sim/",
-        "source": "https://github.com/lewismoten/avioweave-sim"
-      },
-      "role": "Author. Part of AvioWeave, my family of open-source browser tools for home flight simulation.",
-      "problem": "I wanted to drive and fly over places I know, but sims build their worlds from licensed map data. I wanted a whole county built only from data anyone may reuse.",
-      "built": "An MIT sim in plain ES modules with no build step and a small Python standard-library server. You can drive a car, fly a high-wing trainer from the county airport, run a train on the real rail line, paddle a canoe or steer a stern-wheel steamboat. Terrain comes from USGS 3DEP elevation with aerial imagery; roads, bridges, buildings, about 2.3 million trees, power lines and signals come from OpenStreetMap, Overture and federal data. Snow, fog, night lighting, seasons and town events are included, and USB cockpit panels connect through the AvioWeave libraries.",
-      "hard": "The whole county never fits in memory, so every layer is cut into map tiles that stream around the camera, with detail that follows the mode: near detail in the car, coarser and wider from the plane. Each source's license is checked before it ships, and the app credits every one.",
-      "results": "Published from a cleaned export of my private repo, with docs for building every tile layer from public sources. A static live demo runs on GitHub Pages from about 80 MB of license-clean tiles, with no aerial photos and no server."
-    },
-    {
-      "slug": "avioweave-terrain",
-      "title": "AvioWeave Terrain",
-      "subtitle": "Free aerial imagery turned into small material maps for browser flight sims",
-      "group": "Airplane Simulator Devices",
-      "featured": false,
-      "pitch": "A Python pipeline that turns free USDA NAIP aerial imagery and open map data into small material maps and color tints for browser flight sims, for any US county.",
-      "tags": [
-        "Python",
-        "GIS",
-        "Remote sensing",
-        "NAIP",
-        "OpenStreetMap"
-      ],
-      "alt": "AvioWeave Terrain: from maps to flyable terrain. Three stacked layers of a river valley with an airstrip: an aerial photo, a flat material map and a rendered landscape at sunset.",
-      "links": {
-        "source": "https://github.com/lewismoten/avioweave-terrain"
-      },
-      "role": "Author. Part of AvioWeave, my family of open-source browser tools for home flight simulation; AvioWeave Sim is its first consumer.",
-      "problem": "Shipping aerial photos for a whole county costs hundreds of MB and shows everyone's house. I wanted ground that still looks real but downloads small and keeps homes private.",
-      "built": "An MIT Python pipeline, CPU only, that classifies each 1 m ground cell into one of 12 materials, such as grass, forest, crop field, water, asphalt and roofs. It reads NAIP's four bands, including near-infrared, with range reads, adds OpenStreetMap roads, buildings and water plus NLCD land cover, and writes a 1-byte-per-pixel palette map and a 4-8 m color tint that a terrain shader draws with small seamless textures.",
-      "hard": "It runs on rules, with no trained model and no cloud inference, so every class has to be separable by hand-tuned cues. From the image alone, roofs and pavement look the same, and small shaded water is easy to miss, so OSM fills those gaps and each box is checked against OSM.",
-      "results": "Released as v0.1.0, a pilot run on 1-4 km2 boxes in Warren County, Virginia. Fields and forest classify well; open ponds come out at about 41-48% of OSM water pixels, and shaded streams are still missed. A county is estimated at tens of MB instead of hundreds. Public examples show photos only of non-residential ground; town and rural boxes are published as material maps only."
+      "role": "Author. Each piece is its own MIT repository with a README and, for most, a live demo.",
+      "problem": "Home flight simulation usually means desktop software and a driver from each hardware maker. I wanted cockpit hardware, instruments and a whole sim to work from a plain web page, in small pieces anyone can reuse on their own.",
+      "built": "Ten hardware libraries read and light USB flight gear with WebHID or WebUSB: a yoke, rudder pedals, a HOTAS, throttles, a knob box, a gauge screen and switch, radio and autopilot panels. Cockpit draws 29 flight instruments, and Cockpit Designer exports a panel as laser-cut SVGs. Hangar, Liveries and People give three.js games aircraft, 90 paint schemes and rigged characters. AvioWeave Sim lets you drive and fly a real Virginia county built only from public data. Ground School teaches student pilots, and Radio Chatter plays small-airport radio traffic. A [hub page](https://lewismoten.github.io/avioweave/) lists them all.",
+      "hard": "Every device sends its own, often undocumented, report format, so each library maps what the device really sends, and its README says what was seen on real hardware. Small pieces each ship their own demo and tests; the larger apps vendor the libraries they use.",
+      "results": "The instrument panel works with two real panels at once in Chrome on macOS, and the other hardware libraries list what was seen on my own devices. I studied with the Ground School phonetic and instruments courses, and they work for me. The sim runs as a static live demo on GitHub Pages."
     },
     {
       "slug": "data-over-audio",
@@ -1777,7 +1323,8 @@
   "groupNotes": {
     "Earlier open source": "Code I published in the 2000s, before the work above. The whole archive is on GitHub as [my Planet Source Code archive (2000s)](https://github.com/lewismoten/Lewies-Code-Library-PSC), and it has its own [browsable catalog](https://lewismoten.github.io/Lewies-Code-Library-PSC/Browse.htm).",
     "Applied AI and model engineering": "Four of these projects are one series, built step by step: [The tic-tac-toe models](/series/tic-tac-toe-models/), side by side.",
-    "Second Life": "Made as my avatar, Dedric Mauriac, from 2005 on, and written about on [my Second Life blog](https://dedricmauriac.wordpress.com/). Every public Second Life repository is in the [Archive](/archive/) under the second-life tag."
+    "Second Life": "Made as my avatar, Dedric Mauriac, from 2005 on, and written about on [my Second Life blog](https://dedricmauriac.wordpress.com/). Every public Second Life repository is in the [Archive](/archive/) under the second-life tag.",
+    "Airplane Simulator Devices": "Every AvioWeave repository (hardware libraries, instruments, 3D models, the sim and Ground School) is listed with its demo on [the AvioWeave hub](https://lewismoten.github.io/avioweave/)."
   },
   "series": [
     {

@@ -19,26 +19,7 @@ profile_groups:
       - gamemaker-pocket
   - heading: Airplane Simulator Devices
     projects:
-      - avioweave-instrument-panel
-      - avioweave-multi-panel
-      - avioweave-radio-panel
-      - avioweave-switch-panel
-      - avioweave-throttle-quadrant
-      - avioweave-power-levers
-      - avioweave-usb-tester
-      - avioweave-knob
-      - avioweave-rudder-pedals
-      - avioweave-yoke
-      - avioweave-hangar
-      - avioweave-people
-      - avioweave-liveries
-      - avioweave-hotas
-      - avioweave-cockpit
-      - avioweave-cockpit-designer
-      - avioweave-ground-school
-      - avioweave-radio-chatter
-      - avioweave-sim
-      - avioweave-terrain
+      - avioweave
   - heading: Browser tools and visualization
     projects:
       - data-over-audio

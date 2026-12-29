@@ -3,67 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AvioWeave Switch Panel: A USB switch panel read and lit from the browser | Lewis Moten</title>
-<meta name="description" content="A zero-dependency JavaScript library that reads a USB flight simulator switch panel's 13 switches, magneto knob and gear lever and sets its three landing gear lights straight from a web page, with no driver or desktop software.">
-<link rel="canonical" href="https://github.lewismoten.com/projects/avioweave-switch-panel/">
-
-<meta property="og:type" content="article">
-<meta property="og:site_name" content="Lewis Moten">
-<meta property="og:title" content="AvioWeave Switch Panel: A USB switch panel read and lit from the browser | Lewis Moten">
-<meta property="og:description" content="A zero-dependency JavaScript library that reads a USB flight simulator switch panel's 13 switches, magneto knob and gear lever and sets its three landing gear lights straight from a web page, with no driver or desktop software.">
-<meta property="og:url" content="https://github.lewismoten.com/projects/avioweave-switch-panel/">
-<meta property="og:image" content="https://github.lewismoten.com/img/projects/avioweave-switch-panel.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="AvioWeave Switch Panel: A USB switch panel read and lit from the browser | Lewis Moten">
-<meta name="twitter:description" content="A zero-dependency JavaScript library that reads a USB flight simulator switch panel's 13 switches, magneto knob and gear lever and sets its three landing gear lights straight from a web page, with no driver or desktop software.">
-<meta name="twitter:image" content="https://github.lewismoten.com/img/projects/avioweave-switch-panel.jpg">
-<link rel="alternate" type="application/atom+xml" title="Lewis Moten posts" href="../../feed.xml">
-<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-<script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
-<link rel="stylesheet" href="../../style.css">
+<title>AvioWeave Switch Panel has moved</title>
+<link rel="canonical" href="https://lewismoten.github.io/avioweave/#avioweave-switch-panel">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=https://lewismoten.github.io/avioweave/#avioweave-switch-panel">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="top">
-<div class="wrap bar">
-<a class="brand" href="../../index.html">Lewis Moten</a>
-<nav aria-label="Main">
-<ul>
-<li><a href="../../index.html">Home</a></li>
-<li><a href="../../projects/index.html" aria-current="page">Projects</a></li>
-<li><a href="../../archive/index.html">Archive</a></li>
-<li><a href="../../posts/index.html">Posts</a></li>
-<li><a href="../../about/index.html">About</a></li>
-</ul>
-</nav>
-<button class="theme" type="button" id="theme" hidden>Theme</button>
-</div>
-</header>
-<main id="main" class="wrap" tabindex="-1">
-<nav aria-label="Breadcrumb" class="crumb"><a href="../../projects/index.html">Projects</a> / Airplane Simulator Devices</nav>
-<article class="project">
-<h1>AvioWeave Switch Panel</h1>
-<p class="sub">A USB switch panel read and lit from the browser</p>
-<img class="hero-img" src="../../img/projects/avioweave-switch-panel.jpg" alt="AvioWeave Switch Panel: From browser to cockpit. A switch panel with a magneto knob marked OFF, R, L, BOTH and START, red BAT and ALT switches among 13 toggle switches, three green landing gear lights in a triangle and a gear lever between GEAR UP and GEAR DOWN." width="640" height="320" decoding="async" fetchpriority="high">
-<p class="lede">A zero-dependency JavaScript library that reads a USB flight simulator switch panel's 13 switches, magneto knob and gear lever and sets its three landing gear lights straight from a web page, with no driver or desktop software.</p>
-<p class="links"><a class="btn" href="https://lewismoten.github.io/avioweave-switch-panel/">Live demo</a> <a class="btn" href="https://github.com/lewismoten/avioweave-switch-panel">Source</a></p>
-<nav class="toc" aria-label="On this page"><a href="#executive-summary">Executive summary</a> · <a href="#technical-overview">Technical overview</a></nav>
-<section class="part" id="executive-summary"><h2>Executive summary</h2>
-<h3>Why it exists</h3><p>The panel only worked with the maker's software. It has 13 switches (battery, alternator, avionics, fuel pump, de-ice, pitot heat, cowl flaps and six lights), a magneto and starter knob, a gear lever and three gear lights that show red, green, yellow (both) or off.</p>
-<h3>Outcome</h3><p>On a real panel (macOS, Chrome, USB-C hub): switches move the picture, the magneto reads correctly after an L/R fix, and gear lights go green at connect. The gear lever reads the right way: lowered, the lights go red, then green; raised, red, then off. Writing <code>07</code> turns all three green; N green plus N red shows yellow. Identify blinks the nose light yellow for about 3 seconds. The lights are very bright. Windows and Linux are untested on hardware.</p>
-<h3>My role</h3><p>Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.</p></section>
-<section class="part" id="technical-overview"><h2>Technical overview</h2>
-<h3>How it works</h3><p>An MIT WebHID library: events report every switch, the knob and the lever; the page sets each gear light. The demo's 3D airplane follows the switches: the gear retracts into the wing, PANEL and AVIONICS light the cabin, TAXI and LANDING cast beams and the cowl flaps open. A BAT, ALT and FUEL PUMP gauge dashboard and a plain-words magneto explanation sit beside it.</p>
-<h3>Hard parts</h3><p>On macOS Chrome through a USB-C hub, reading the panel's feature report back wedged every later light write until a replug. So the library never reads it by itself, sends one 1-byte feature write at a time, and the demo offers a <strong>Reconnect</strong> button.</p><h3>Stack</h3>
-<ul class="tags plain-tags"><li>JavaScript</li><li>WebHID</li><li>Flight simulation</li><li>Hardware</li><li>three.js</li></ul></section>
-
-</article>
-</main>
-<footer class="foot">
-<div class="wrap">
-<p>Written and built by Lewis Moten. Project images are the social previews from each project's repository. <a href="../../feed.xml">Posts feed</a></p>
-</div>
-</footer>
-<script src="../../theme.js" defer></script>
+<p>AvioWeave Switch Panel has moved to <a href="https://lewismoten.github.io/avioweave/#avioweave-switch-panel">https://lewismoten.github.io/avioweave/#avioweave-switch-panel</a>.</p>
 </body>
 </html>

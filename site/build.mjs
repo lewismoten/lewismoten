@@ -459,6 +459,31 @@ writeFileSync(join(OUT, 'feed.xml'), rehost(feed));
 writeFileSync(join(OUT, 'sitemap.xml'), sitemap);
 writeFileSync(join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${BASE}/sitemap.xml\n`);
 writeFileSync(join(OUT, '.nojekyll'), '');
+// Old pages that moved (site.json `redirects`: path -> { title, to }): a tiny page that sends the
+// visitor on, so links to the old address keep working. Not listed in the sitemap.
+for (const [path, r] of Object.entries(site.redirects || {})) {
+  if (pages.some((p) => p.path === path)) throw new Error(`redirect ${path} would replace a real page`);
+  const dir = join(OUT, path);
+  mkdirSync(dir, { recursive: true });
+  writeFileSync(
+    join(dir, 'index.html'),
+    `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(r.title)} has moved</title>
+<link rel="canonical" href="${esc(r.to)}">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=${esc(r.to)}">
+</head>
+<body>
+<p>${esc(r.title)} has moved to <a href="${esc(r.to)}">${esc(r.to)}</a>.</p>
+</body>
+</html>
+`,
+  );
+}
 cpSync(join(ROOT, 'static'), OUT, { recursive: true });
 cpSync(join(ROOT, 'img'), join(OUT, 'img'), { recursive: true });
 console.log(`built ${pages.length + 1} pages, ${projects.length} projects, ${posts.length} posts -> ../docs/`);

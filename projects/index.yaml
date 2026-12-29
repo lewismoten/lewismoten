@@ -38,6 +38,7 @@ profile_groups:
       - avioweave-ground-school
       - avioweave-radio-chatter
       - avioweave-sim
+      - avioweave-terrain
   - heading: Browser tools and visualization
     projects:
       - data-over-audio

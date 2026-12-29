@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AvioWeave Terrain: Free aerial imagery turned into small material maps for browser flight sims | Lewis Moten</title>
+<meta name="description" content="A Python pipeline that turns free USDA NAIP aerial imagery and open map data into small material maps and color tints for browser flight sims, for any US county.">
+<link rel="canonical" href="https://github.lewismoten.com/projects/avioweave-terrain/">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Lewis Moten">
+<meta property="og:title" content="AvioWeave Terrain: Free aerial imagery turned into small material maps for browser flight sims | Lewis Moten">
+<meta property="og:description" content="A Python pipeline that turns free USDA NAIP aerial imagery and open map data into small material maps and color tints for browser flight sims, for any US county.">
+<meta property="og:url" content="https://github.lewismoten.com/projects/avioweave-terrain/">
+<meta property="og:image" content="https://github.lewismoten.com/img/projects/avioweave-terrain.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AvioWeave Terrain: Free aerial imagery turned into small material maps for browser flight sims | Lewis Moten">
+<meta name="twitter:description" content="A Python pipeline that turns free USDA NAIP aerial imagery and open map data into small material maps and color tints for browser flight sims, for any US county.">
+<meta name="twitter:image" content="https://github.lewismoten.com/img/projects/avioweave-terrain.jpg">
+<link rel="alternate" type="application/atom+xml" title="Lewis Moten posts" href="../../feed.xml">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<div class="wrap bar">
+<a class="brand" href="../../index.html">Lewis Moten</a>
+<nav aria-label="Main">
+<ul>
+<li><a href="../../index.html">Home</a></li>
+<li><a href="../../projects/index.html" aria-current="page">Projects</a></li>
+<li><a href="../../archive/index.html">Archive</a></li>
+<li><a href="../../posts/index.html">Posts</a></li>
+<li><a href="../../about/index.html">About</a></li>
+</ul>
+</nav>
+<button class="theme" type="button" id="theme" hidden>Theme</button>
+</div>
+</header>
+<main id="main" class="wrap" tabindex="-1">
+<nav aria-label="Breadcrumb" class="crumb"><a href="../../projects/index.html">Projects</a> / Airplane Simulator Devices</nav>
+<article class="project">
+<h1>AvioWeave Terrain</h1>
+<p class="sub">Free aerial imagery turned into small material maps for browser flight sims</p>
+<img class="hero-img" src="../../img/projects/avioweave-terrain.jpg" alt="AvioWeave Terrain: from maps to flyable terrain. Three stacked layers of a river valley with an airstrip: an aerial photo, a flat material map and a rendered landscape at sunset." width="640" height="320" decoding="async" fetchpriority="high">
+<p class="lede">A Python pipeline that turns free USDA NAIP aerial imagery and open map data into small material maps and color tints for browser flight sims, for any US county.</p>
+<p class="links"><a class="btn" href="https://github.com/lewismoten/avioweave-terrain">Source</a></p>
+<nav class="toc" aria-label="On this page"><a href="#executive-summary">Executive summary</a> · <a href="#technical-overview">Technical overview</a></nav>
+<section class="part" id="executive-summary"><h2>Executive summary</h2>
+<h3>Why it exists</h3><p>Shipping aerial photos for a whole county costs hundreds of MB and shows everyone's house. I wanted ground that still looks real but downloads small and keeps homes private.</p>
+<h3>Outcome</h3><p>Released as v0.1.0, a pilot run on 1-4 km2 boxes in Warren County, Virginia. Fields and forest classify well; open ponds come out at about 41-48% of OSM water pixels, and shaded streams are still missed. A county is estimated at tens of MB instead of hundreds. Public examples show photos only of non-residential ground; town and rural boxes are published as material maps only.</p>
+<h3>My role</h3><p>Author. Part of AvioWeave, my family of open-source browser tools for home flight simulation; AvioWeave Sim is its first consumer.</p></section>
+<section class="part" id="technical-overview"><h2>Technical overview</h2>
+<h3>How it works</h3><p>An MIT Python pipeline, CPU only, that classifies each 1 m ground cell into one of 12 materials, such as grass, forest, crop field, water, asphalt and roofs. It reads NAIP's four bands, including near-infrared, with range reads, adds OpenStreetMap roads, buildings and water plus NLCD land cover, and writes a 1-byte-per-pixel palette map and a 4-8 m color tint that a terrain shader draws with small seamless textures.</p>
+<h3>Hard parts</h3><p>It runs on rules, with no trained model and no cloud inference, so every class has to be separable by hand-tuned cues. From the image alone, roofs and pavement look the same, and small shaded water is easy to miss, so OSM fills those gaps and each box is checked against OSM.</p><h3>Stack</h3>
+<ul class="tags plain-tags"><li>Python</li><li>GIS</li><li>Remote sensing</li><li>NAIP</li><li>OpenStreetMap</li></ul></section>
+
+</article>
+</main>
+<footer class="foot">
+<div class="wrap">
+<p>Written and built by Lewis Moten. Project images are the social previews from each project's repository. <a href="../../feed.xml">Posts feed</a></p>
+</div>
+</footer>
+<script src="../../theme.js" defer></script>
+</body>
+</html>

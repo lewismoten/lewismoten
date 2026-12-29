@@ -1,0 +1,12 @@
+# Project card used by the profile README and selected-projects PDF.
+name: AvioWeave Terrain
+title: "AvioWeave Terrain | Free aerial imagery turned into small material maps for browser flight sims"
+image: avioweave-terrain.jpg
+description: >-
+  A Python pipeline that classifies free USDA NAIP aerial imagery, with OpenStreetMap and
+  NLCD data, into 12 ground materials and a color tint: small maps a browser flight sim can
+  draw without shipping photos of anyone's house. v0.1.0 pilot; feeds AvioWeave Sim. Part of
+  AvioWeave, browser tools for home flight simulation.
+links:
+  - label: Source
+    url: https://github.com/lewismoten/avioweave-terrain

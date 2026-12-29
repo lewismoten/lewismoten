@@ -2570,6 +2570,28 @@
   "ndesc": false
  },
  {
+  "name": "avioweave-terrain",
+  "description": "AvioWeave Terrain. Part of the AvioWeave family. Turns free USDA NAIP aerial imagery and open map data into small material tiles for browser flight sims, for any US county.",
+  "origin": "2026",
+  "last": "2026",
+  "language": "Python",
+  "topics": [
+   "avioweave",
+   "flight-simulator",
+   "gis",
+   "naip",
+   "openstreetmap",
+   "python",
+   "remote-sensing",
+   "terrain"
+  ],
+  "pages": false,
+  "homepage": "",
+  "thumb": true,
+  "estimate": false,
+  "ndesc": false
+ },
+ {
   "name": "avioweave-radio-chatter",
   "description": "AvioWeave Radio Chatter: believable radio traffic for a non-towered airport in a browser flight sim, with swappable location packs and prerecorded voices. Part of the AvioWeave family of browser-based flight simulator projects.",
   "origin": "2026",

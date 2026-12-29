@@ -884,6 +884,30 @@
       "results": "Published from a cleaned export of my private repo, with docs for building every tile layer from public sources. A static live demo runs on GitHub Pages from about 80 MB of license-clean tiles, with no aerial photos and no server."
     },
     {
+      "slug": "avioweave-terrain",
+      "title": "AvioWeave Terrain",
+      "subtitle": "Free aerial imagery turned into small material maps for browser flight sims",
+      "group": "Airplane Simulator Devices",
+      "featured": false,
+      "pitch": "A Python pipeline that turns free USDA NAIP aerial imagery and open map data into small material maps and color tints for browser flight sims, for any US county.",
+      "tags": [
+        "Python",
+        "GIS",
+        "Remote sensing",
+        "NAIP",
+        "OpenStreetMap"
+      ],
+      "alt": "AvioWeave Terrain: from maps to flyable terrain. Three stacked layers of a river valley with an airstrip: an aerial photo, a flat material map and a rendered landscape at sunset.",
+      "links": {
+        "source": "https://github.com/lewismoten/avioweave-terrain"
+      },
+      "role": "Author. Part of AvioWeave, my family of open-source browser tools for home flight simulation; AvioWeave Sim is its first consumer.",
+      "problem": "Shipping aerial photos for a whole county costs hundreds of MB and shows everyone's house. I wanted ground that still looks real but downloads small and keeps homes private.",
+      "built": "An MIT Python pipeline, CPU only, that classifies each 1 m ground cell into one of 12 materials, such as grass, forest, crop field, water, asphalt and roofs. It reads NAIP's four bands, including near-infrared, with range reads, adds OpenStreetMap roads, buildings and water plus NLCD land cover, and writes a 1-byte-per-pixel palette map and a 4-8 m color tint that a terrain shader draws with small seamless textures.",
+      "hard": "It runs on rules, with no trained model and no cloud inference, so every class has to be separable by hand-tuned cues. From the image alone, roofs and pavement look the same, and small shaded water is easy to miss, so OSM fills those gaps and each box is checked against OSM.",
+      "results": "Released as v0.1.0, a pilot run on 1-4 km2 boxes in Warren County, Virginia. Fields and forest classify well; open ponds come out at about 41-48% of OSM water pixels, and shaded streams are still missed. A county is estimated at tens of MB instead of hundreds. Public examples show photos only of non-residential ground; town and rural boxes are published as material maps only."
+    },
+    {
       "slug": "data-over-audio",
       "title": "Data Over Audio",
       "subtitle": "Web Audio API",

@@ -2547,5 +2547,26 @@
   "thumb": true,
   "estimate": false,
   "ndesc": false
+ },
+ {
+  "name": "avioweave-radio-chatter",
+  "description": "AvioWeave Radio Chatter: believable radio traffic for a non-towered airport in a browser flight sim, with swappable location packs and prerecorded voices. Part of the AvioWeave family of browser-based flight simulator projects.",
+  "origin": "2026",
+  "last": "2026",
+  "language": "JavaScript",
+  "topics": [
+   "aviation",
+   "avioweave",
+   "flight-simulator",
+   "javascript",
+   "radio",
+   "text-to-speech",
+   "web-audio"
+  ],
+  "pages": true,
+  "homepage": "https://lewismoten.github.io/avioweave-radio-chatter/",
+  "thumb": true,
+  "estimate": false,
+  "ndesc": false
  }
 ]

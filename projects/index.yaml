@@ -35,6 +35,7 @@ profile_groups:
       - avioweave-cockpit
       - avioweave-cockpit-designer
       - avioweave-ground-school
+      - avioweave-radio-chatter
       - avioweave-sim
   - heading: Browser tools and visualization
     projects:

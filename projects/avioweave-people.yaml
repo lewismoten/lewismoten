@@ -3,10 +3,10 @@ name: AvioWeave People
 title: "AvioWeave People | Rigged 3D characters for browser games and flight demos"
 image: avioweave-people.jpg
 description: >-
-  Rigged three.js characters. First: the Saucer Academy alien, with 69 face shapes,
-  eyes that aim, spring antennae, hand-keyed clips and three levels of detail; it flies
-  the saucer in AvioWeave Hangar and Ground School. Part of AvioWeave, browser-based
-  flight simulator projects.
+  Rigged three.js characters for AvioWeave: the Saucer Academy alien (69 face shapes,
+  spring antennae, hand-keyed clips; it flies the saucer in AvioWeave Hangar and Ground
+  School), plus customizable, rigged pilots, workers and seeded crowds on one body, with
+  walk, wave and sit clips and jiggle scaled by body fat.
 links:
   - label: Live demo
     url: https://lewismoten.github.io/avioweave-people/

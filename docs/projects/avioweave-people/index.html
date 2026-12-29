@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AvioWeave People: Rigged 3D characters for browser games and flight demos | Lewis Moten</title>
-<meta name="description" content="Three.js characters for the AvioWeave family: the rigged Saucer Academy alien, plus customizable pilots, workers and seeded crowds on one shared body.">
+<meta name="description" content="Three.js characters for the AvioWeave family: the rigged Saucer Academy alien, plus customizable, rigged pilots, workers and seeded crowds on one shared body.">
 <link rel="canonical" href="https://github.lewismoten.com/projects/avioweave-people/">
 
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Lewis Moten">
 <meta property="og:title" content="AvioWeave People: Rigged 3D characters for browser games and flight demos | Lewis Moten">
-<meta property="og:description" content="Three.js characters for the AvioWeave family: the rigged Saucer Academy alien, plus customizable pilots, workers and seeded crowds on one shared body.">
+<meta property="og:description" content="Three.js characters for the AvioWeave family: the rigged Saucer Academy alien, plus customizable, rigged pilots, workers and seeded crowds on one shared body.">
 <meta property="og:url" content="https://github.lewismoten.com/projects/avioweave-people/">
 <meta property="og:image" content="https://github.lewismoten.com/img/projects/avioweave-people.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="AvioWeave People: Rigged 3D characters for browser games and flight demos | Lewis Moten">
-<meta name="twitter:description" content="Three.js characters for the AvioWeave family: the rigged Saucer Academy alien, plus customizable pilots, workers and seeded crowds on one shared body.">
+<meta name="twitter:description" content="Three.js characters for the AvioWeave family: the rigged Saucer Academy alien, plus customizable, rigged pilots, workers and seeded crowds on one shared body.">
 <meta name="twitter:image" content="https://github.lewismoten.com/img/projects/avioweave-people.jpg">
 <link rel="alternate" type="application/atom+xml" title="Lewis Moten posts" href="../../feed.xml">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
@@ -45,16 +45,16 @@
 <h1>AvioWeave People</h1>
 <p class="sub">Rigged 3D characters for browser games and flight demos</p>
 <img class="hero-img" src="../../img/projects/avioweave-people.jpg" alt="AvioWeave People: From browser to cockpit. The Saucer Academy alien waving between a pilot and a ground-crew worker." width="640" height="320" decoding="async" fetchpriority="high">
-<p class="lede">Three.js characters for the AvioWeave family: the rigged Saucer Academy alien, plus customizable pilots, workers and seeded crowds on one shared body.</p>
+<p class="lede">Three.js characters for the AvioWeave family: the rigged Saucer Academy alien, plus customizable, rigged pilots, workers and seeded crowds on one shared body.</p>
 <p class="links"><a class="btn" href="https://lewismoten.github.io/avioweave-people/">Live demo</a> <a class="btn" href="https://github.com/lewismoten/avioweave-people">Source</a></p>
 <nav class="toc" aria-label="On this page"><a href="#executive-summary">Executive summary</a> · <a href="#technical-overview">Technical overview</a></nav>
 <section class="part" id="executive-summary"><h2>Executive summary</h2>
 <h3>Why it exists</h3><p>My aircraft models and flight lessons needed someone in the seat, and I wanted characters anyone could drop into their own three.js games without licensing a stock rig.</p>
-<h3>Outcome</h3><p>Released as v0.2.0 with a live demo, unit and browser tests, and README pictures rendered from fixed seeds. The alien already pilots the saucer in two other AvioWeave projects.</p>
+<h3>Outcome</h3><p>Released as v0.3.0 with a live demo, including a heavy versus muscular walking comparison, plus unit and browser tests. The alien already pilots the saucer in two other AvioWeave projects.</p>
 <h3>My role</h3><p>Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.</p></section>
 <section class="part" id="technical-overview"><h2>Technical overview</h2>
-<h3>How it works</h3><p>An MIT library of plain JavaScript modules; three.js is the only dependency. The Saucer Academy alien is a chibi pilot with a VRM 1.0 rig, 69 face shapes, eyes that aim, spring antennae and eight hand-keyed clips, and it flies the saucer in AvioWeave Hangar and Ground School. Release 0.2.0 adds a pilot and a ground-crew worker on one shared body with 83 shape sliders, so any clothing item fits anyone. The demo adjusts body, face, skin, eyes, hair and eight clothing slots, or makes a random person from a shareable seed. The humans are posed, not rigged yet.</p>
-<h3>Hard parts</h3><p>A cartoon face has to stay clean in every pose. Scripted checks prove the eyes turn as one rigid ball, the lids never dip into the eyeball, and the cuffs and tongue never pass through the skin in any clip. The antennae lag, overshoot and settle on their own, with left and right tuned differently so they never move as a mirrored pair. On the humans, skin under worn clothes is hidden so it never pokes through.</p><h3>Stack</h3>
+<h3>How it works</h3><p>An MIT library of plain JavaScript modules; three.js is the only dependency. The Saucer Academy alien is a chibi pilot with a VRM 1.0 rig, 69 face shapes, eyes that aim, spring antennae and eight hand-keyed clips, and it flies the saucer in AvioWeave Hangar and Ground School. A pilot and a ground-crew worker share one body with 83 shape sliders, so any clothing item fits anyone, and a random person comes from a shareable seed. Release 0.3.0 rigs them with the same skeleton naming, fingers included, and adds idle, walk, wave and sit clips.</p>
+<h3>Hard parts</h3><p>A cartoon face has to stay clean in every pose. Scripted checks prove the eyes turn as one rigid ball, the lids never dip into the eyeball, and the cuffs and tongue never pass through the skin in any clip. On the humans, the skeleton refits itself to every slider mix so tall, short, heavy and slim bodies bend at their own joints, and soft tissue jiggles by body fat: a heavy belly bounces while a muscular body stays firm.</p><h3>Stack</h3>
 <ul class="tags plain-tags"><li>JavaScript</li><li>three.js</li><li>3D</li><li>Character rigging</li><li>WebGL</li></ul></section>
 
 </article>

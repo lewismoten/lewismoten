@@ -691,7 +691,7 @@
       "subtitle": "Rigged 3D characters for browser games and flight demos",
       "group": "Airplane Simulator Devices",
       "featured": false,
-      "pitch": "Three.js characters for the AvioWeave family: the rigged Saucer Academy alien, plus customizable pilots, workers and seeded crowds on one shared body.",
+      "pitch": "Three.js characters for the AvioWeave family: the rigged Saucer Academy alien, plus customizable, rigged pilots, workers and seeded crowds on one shared body.",
       "tags": [
         "JavaScript",
         "three.js",
@@ -706,9 +706,9 @@
       },
       "role": "Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.",
       "problem": "My aircraft models and flight lessons needed someone in the seat, and I wanted characters anyone could drop into their own three.js games without licensing a stock rig.",
-      "built": "An MIT library of plain JavaScript modules; three.js is the only dependency. The Saucer Academy alien is a chibi pilot with a VRM 1.0 rig, 69 face shapes, eyes that aim, spring antennae and eight hand-keyed clips, and it flies the saucer in AvioWeave Hangar and Ground School. Release 0.2.0 adds a pilot and a ground-crew worker on one shared body with 83 shape sliders, so any clothing item fits anyone. The demo adjusts body, face, skin, eyes, hair and eight clothing slots, or makes a random person from a shareable seed. The humans are posed, not rigged yet.",
-      "hard": "A cartoon face has to stay clean in every pose. Scripted checks prove the eyes turn as one rigid ball, the lids never dip into the eyeball, and the cuffs and tongue never pass through the skin in any clip. The antennae lag, overshoot and settle on their own, with left and right tuned differently so they never move as a mirrored pair. On the humans, skin under worn clothes is hidden so it never pokes through.",
-      "results": "Released as v0.2.0 with a live demo, unit and browser tests, and README pictures rendered from fixed seeds. The alien already pilots the saucer in two other AvioWeave projects."
+      "built": "An MIT library of plain JavaScript modules; three.js is the only dependency. The Saucer Academy alien is a chibi pilot with a VRM 1.0 rig, 69 face shapes, eyes that aim, spring antennae and eight hand-keyed clips, and it flies the saucer in AvioWeave Hangar and Ground School. A pilot and a ground-crew worker share one body with 83 shape sliders, so any clothing item fits anyone, and a random person comes from a shareable seed. Release 0.3.0 rigs them with the same skeleton naming, fingers included, and adds idle, walk, wave and sit clips.",
+      "hard": "A cartoon face has to stay clean in every pose. Scripted checks prove the eyes turn as one rigid ball, the lids never dip into the eyeball, and the cuffs and tongue never pass through the skin in any clip. On the humans, the skeleton refits itself to every slider mix so tall, short, heavy and slim bodies bend at their own joints, and soft tissue jiggles by body fat: a heavy belly bounces while a muscular body stays firm.",
+      "results": "Released as v0.3.0 with a live demo, including a heavy versus muscular walking comparison, plus unit and browser tests. The alien already pilots the saucer in two other AvioWeave projects."
     },
     {
       "slug": "avioweave-liveries",

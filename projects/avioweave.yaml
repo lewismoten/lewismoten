@@ -6,11 +6,11 @@ description: >-
   A family of 20 small, reusable open-source repositories for flight simulation in the
   browser: USB cockpit hardware over WebHID and WebUSB, flight instruments, 3D aircraft and
   people, a sim of a real US county built only from public data, and a free ground school.
-  Every repository is listed with its demo on the AvioWeave hub.
+  Every repository is in the avioweave organization on GitHub, listed with its demo.
 links:
   - label: All AvioWeave libraries
-    url: https://lewismoten.github.io/avioweave/
+    url: https://avioweave.github.io/
   - label: Sim live demo
-    url: https://lewismoten.github.io/avioweave-sim/
-  - label: Source
-    url: https://github.com/lewismoten/avioweave
+    url: https://avioweave.github.io/sim/
+  - label: GitHub organization
+    url: https://github.com/avioweave

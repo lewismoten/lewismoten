@@ -34,7 +34,7 @@ Or open `../docs/index.html` straight from the file system: the build writes eve
 
 ## Add a project
 
-AvioWeave repositories are not added here one by one: they go on the [AvioWeave hub](https://lewismoten.github.io/avioweave/) (its `repos.json`, then `python3 scripts/update.py` in that repository), and this site keeps a single AvioWeave entry that links to it.
+AvioWeave repositories are not added here one by one: they live in the [avioweave organization](https://github.com/avioweave) and are listed on [avioweave.github.io](https://avioweave.github.io/) (its `repos.json`, then `python3 scripts/update.py` in that repository). This site keeps a single AvioWeave entry that links there. The old demo addresses (`/avioweave-<name>/`) forward to the new ones from `static/avioweave-*/index.html` and the 404 page.
 
 
 Add an object to `content/projects.json`:

@@ -2206,25 +2206,5 @@
   "thumb": true,
   "estimate": false,
   "ndesc": false
- },
- {
-  "name": "avioweave",
-  "description": "AvioWeave hub: every public AvioWeave repository (USB cockpit hardware libraries, flight instruments, 3D aircraft and people, the sim, Ground School) in one place, with demos.",
-  "origin": "2026",
-  "last": "2026",
-  "language": "HTML",
-  "topics": [
-   "avioweave",
-   "flight-simulator",
-   "webhid",
-   "webusb",
-   "threejs",
-   "javascript"
-  ],
-  "pages": true,
-  "homepage": "https://lewismoten.github.io/avioweave/",
-  "thumb": true,
-  "estimate": false,
-  "ndesc": false
  }
 ]

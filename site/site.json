@@ -157,83 +157,83 @@
   "redirects": {
     "/projects/avioweave-instrument-panel/": {
       "title": "AvioWeave Flight Instrument Panel",
-      "to": "https://lewismoten.github.io/avioweave/#avioweave-instrument-panel"
+      "to": "https://avioweave.github.io/#instrument-panel"
     },
     "/projects/avioweave-multi-panel/": {
       "title": "AvioWeave Multi Panel",
-      "to": "https://lewismoten.github.io/avioweave/#avioweave-multi-panel"
+      "to": "https://avioweave.github.io/#multi-panel"
     },
     "/projects/avioweave-radio-panel/": {
       "title": "AvioWeave Radio Panel",
-      "to": "https://lewismoten.github.io/avioweave/#avioweave-radio-panel"
+      "to": "https://avioweave.github.io/#radio-panel"
     },
     "/projects/avioweave-switch-panel/": {
       "title": "AvioWeave Switch Panel",
-      "to": "https://lewismoten.github.io/avioweave/#avioweave-switch-panel"
+      "to": "https://avioweave.github.io/#switch-panel"
     },
     "/projects/avioweave-throttle-quadrant/": {
       "title": "AvioWeave Throttle Quadrant",
-      "to": "https://lewismoten.github.io/avioweave/#avioweave-throttle-quadrant"
+      "to": "https://avioweave.github.io/#throttle-quadrant"
     },
     "/projects/avioweave-power-levers/": {
       "title": "AvioWeave Power Levers",
-      "to": "https://lewismoten.github.io/avioweave/#avioweave-power-levers"
+      "to": "https://avioweave.github.io/#power-levers"
     },
     "/projects/avioweave-usb-tester/": {
       "title": "AvioWeave USB Tester",
-      "to": "https://lewismoten.github.io/avioweave/#avioweave-usb-tester"
+      "to": "https://avioweave.github.io/#usb-tester"
     },
     "/projects/avioweave-knob/": {
       "title": "AvioWeave Knob",
-      "to": "https://lewismoten.github.io/avioweave/#avioweave-knob"
+      "to": "https://avioweave.github.io/#knob"
     },
     "/projects/avioweave-rudder-pedals/": {
       "title": "AvioWeave Rudder Pedals",
-      "to": "https://lewismoten.github.io/avioweave/#avioweave-rudder-pedals"
+      "to": "https://avioweave.github.io/#rudder-pedals"
     },
     "/projects/avioweave-yoke/": {
       "title": "AvioWeave Yoke",
-      "to": "https://lewismoten.github.io/avioweave/#avioweave-yoke"
+      "to": "https://avioweave.github.io/#yoke"
     },
     "/projects/avioweave-hangar/": {
       "title": "AvioWeave Hangar",
-      "to": "https://lewismoten.github.io/avioweave/#avioweave-hangar"
+      "to": "https://avioweave.github.io/#hangar"
     },
     "/projects/avioweave-people/": {
       "title": "AvioWeave People",
-      "to": "https://lewismoten.github.io/avioweave/#avioweave-people"
+      "to": "https://avioweave.github.io/#people"
     },
     "/projects/avioweave-liveries/": {
       "title": "AvioWeave Liveries",
-      "to": "https://lewismoten.github.io/avioweave/#avioweave-liveries"
+      "to": "https://avioweave.github.io/#liveries"
     },
     "/projects/avioweave-hotas/": {
       "title": "AvioWeave HOTAS",
-      "to": "https://lewismoten.github.io/avioweave/#avioweave-hotas"
+      "to": "https://avioweave.github.io/#hotas"
     },
     "/projects/avioweave-cockpit/": {
       "title": "AvioWeave Cockpit",
-      "to": "https://lewismoten.github.io/avioweave/#avioweave-cockpit"
+      "to": "https://avioweave.github.io/#cockpit"
     },
     "/projects/avioweave-cockpit-designer/": {
       "title": "AvioWeave Cockpit Designer",
-      "to": "https://lewismoten.github.io/avioweave/#avioweave-cockpit-designer"
+      "to": "https://avioweave.github.io/#cockpit-designer"
     },
     "/projects/avioweave-ground-school/": {
       "title": "AvioWeave Ground School",
-      "to": "https://lewismoten.github.io/avioweave/#avioweave-ground-school"
+      "to": "https://avioweave.github.io/#ground-school"
     },
     "/projects/avioweave-radio-chatter/": {
       "title": "AvioWeave Radio Chatter",
-      "to": "https://lewismoten.github.io/avioweave/#avioweave-radio-chatter"
+      "to": "https://avioweave.github.io/#radio-chatter"
     },
     "/projects/avioweave-sim/": {
       "title": "AvioWeave Sim",
-      "to": "https://lewismoten.github.io/avioweave/#avioweave-sim"
+      "to": "https://avioweave.github.io/#sim"
     },
     "/projects/avioweave-terrain/": {
       "title": "AvioWeave Terrain",
-      "to": "https://lewismoten.github.io/avioweave/#avioweave-terrain"
+      "to": "https://avioweave.github.io/#terrain"
     }
   }
 }

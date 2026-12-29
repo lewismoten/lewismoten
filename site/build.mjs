@@ -431,7 +431,9 @@ const notFound = page({
   title: 'Page not found',
   description: 'That page is not here.',
   noindex: true,
-  body: `<h1>Page not found</h1><p>That page is not here. Try the <a href="/">home page</a>, the <a href="/projects/">projects</a>, or the <a href="/posts/">posts</a>.</p>`,
+  // AvioWeave demos moved from /avioweave-<name>/ to https://avioweave.github.io/<name>/; keep deep links working.
+  body: `<script>var m=location.pathname.match(/\\/avioweave-([a-z0-9-]+)(\\/.*)?$/);if(m)location.replace('https://avioweave.github.io/'+m[1]+(m[2]||'/')+location.search+location.hash);</script>
+<h1>Page not found</h1><p>That page is not here. Try the <a href="/">home page</a>, the <a href="/projects/">projects</a>, or the <a href="/posts/">posts</a>.</p>`,
 });
 
 // ---------- write ----------

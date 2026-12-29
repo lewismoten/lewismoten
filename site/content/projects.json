@@ -422,7 +422,7 @@
         "three.js",
         "Flight simulation"
       ],
-      "alt": "AvioWeave: 20 small open-source pieces for flight simulation in the browser. A grid of the project previews: the sim, terrain, aircraft, paint schemes, people, cockpit gauges, USB panels, a yoke, pedals and a HOTAS.",
+      "alt": "AvioWeave: open-source flight simulation in your browser. A light airplane flies over a river valley at sunset, beside a yoke, a headset and a chart.",
       "links": {
         "demo": "https://avioweave.github.io/sim/",
         "source": "https://github.com/avioweave",

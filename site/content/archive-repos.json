@@ -2526,5 +2526,26 @@
   "thumb": true,
   "estimate": false,
   "ndesc": false
+ },
+ {
+  "name": "avioweave-sim",
+  "description": "AvioWeave Sim. Part of the AvioWeave family of browser-based flight simulator peripherals. Drive and fly a real US county built only from public data; Warren County, Virginia is the first region.",
+  "origin": "2026",
+  "last": "2026",
+  "language": "JavaScript",
+  "topics": [
+   "browser-game",
+   "flight-simulator",
+   "gis",
+   "lidar",
+   "openstreetmap",
+   "threejs",
+   "virginia"
+  ],
+  "pages": false,
+  "homepage": "",
+  "thumb": true,
+  "estimate": false,
+  "ndesc": false
  }
 ]

@@ -809,6 +809,30 @@
       "results": "I studied with the phonetic course, and my feedback shaped it: questions became untimed and quick-fire, with timed practice optional, and Speak mode was fixed to accept the radio words. I've also studied with the instruments course, and it works for me."
     },
     {
+      "slug": "avioweave-sim",
+      "title": "AvioWeave Sim",
+      "subtitle": "Drive, fly and paddle a real US county built only from public data",
+      "group": "Airplane Simulator Devices",
+      "featured": false,
+      "pitch": "A browser sim where you drive, fly, ride the train or paddle a canoe across a real US county built only from public data, starting with Warren County, Virginia.",
+      "tags": [
+        "JavaScript",
+        "three.js",
+        "Python",
+        "GIS",
+        "Flight simulation"
+      ],
+      "alt": "AvioWeave Sim: explore by air, land and water. A high-wing trainer flies over mountains at sunset above a freight train on a river bridge, a canoe and a car on a bridge road.",
+      "links": {
+        "source": "https://github.com/lewismoten/avioweave-sim"
+      },
+      "role": "Author. Part of AvioWeave, my family of open-source browser tools for home flight simulation.",
+      "problem": "I wanted to drive and fly over places I know, but sims build their worlds from licensed map data. I wanted a whole county built only from data anyone may reuse.",
+      "built": "An MIT sim in plain ES modules with no build step and a small Python standard-library server. You can drive a car, fly a high-wing trainer from the county airport, run a train on the real rail line, paddle a canoe or steer a stern-wheel steamboat. Terrain comes from USGS 3DEP elevation with aerial imagery; roads, bridges, buildings, about 2.3 million trees, power lines and signals come from OpenStreetMap, Overture and federal data. Snow, fog, night lighting, seasons and town events are included, and USB cockpit panels connect through the AvioWeave libraries.",
+      "hard": "The whole county never fits in memory, so every layer is cut into map tiles that stream around the camera, with detail that follows the mode: near detail in the car, coarser and wider from the plane. Each source's license is checked before it ships, and the app credits every one.",
+      "results": "Published from a cleaned export of my private repo, with docs for building every tile layer from public sources. There is no live demo, since the tiles are built locally."
+    },
+    {
       "slug": "data-over-audio",
       "title": "Data Over Audio",
       "subtitle": "Web Audio API",

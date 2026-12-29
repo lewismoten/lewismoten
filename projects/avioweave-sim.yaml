@@ -1,0 +1,12 @@
+# Project card used by the profile README and selected-projects PDF.
+name: AvioWeave Sim
+title: "AvioWeave Sim | Drive, fly and paddle a real US county built only from public data"
+image: avioweave-sim.jpg
+description: >-
+  A browser sim of a real US county built only from public data: drive a car, fly a high-wing
+  trainer, run a train or paddle a canoe over streamed terrain, roads, buildings and trees.
+  Warren County, Virginia is the first region. Part of AvioWeave, browser tools for home
+  flight simulation.
+links:
+  - label: Source
+    url: https://github.com/lewismoten/avioweave-sim

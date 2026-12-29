@@ -30,6 +30,7 @@ profile_groups:
       - avioweave-rudder-pedals
       - avioweave-yoke
       - avioweave-hangar
+      - avioweave-people
       - avioweave-liveries
       - avioweave-hotas
       - avioweave-cockpit

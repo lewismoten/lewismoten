@@ -2421,6 +2421,27 @@
   "ndesc": false
  },
  {
+  "name": "avioweave-people",
+  "description": "AvioWeave People. Rigged three.js characters for the AvioWeave family; first, the Saucer Academy alien. Part of the AvioWeave family of browser-based flight simulator projects.",
+  "origin": "2026",
+  "last": "2026",
+  "language": "JavaScript",
+  "topics": [
+   "3d-character",
+   "arkit",
+   "flight-simulator",
+   "gltf",
+   "javascript",
+   "threejs",
+   "vrm"
+  ],
+  "pages": true,
+  "homepage": "https://lewismoten.github.io/avioweave-people/",
+  "thumb": true,
+  "estimate": false,
+  "ndesc": false
+ },
+ {
   "name": "avioweave-liveries",
   "description": "AvioWeave Liveries. 90 aircraft paint designs as three-color masks for airplane, helicopter, paraglider, balloon and blimp, with a paint factory gallery. Part of the AvioWeave family of browser-based flight simulator projects.",
   "origin": "2026",

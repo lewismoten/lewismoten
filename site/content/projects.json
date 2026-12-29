@@ -686,6 +686,31 @@
       "results": "I reviewed Needle in the browser and love it: very good progress, and the canopy looks slick. Published with a live demo and 76 passing unit tests."
     },
     {
+      "slug": "avioweave-people",
+      "title": "AvioWeave People",
+      "subtitle": "Rigged 3D characters for browser games and flight demos",
+      "group": "Airplane Simulator Devices",
+      "featured": false,
+      "pitch": "Rigged three.js characters for the AvioWeave family. First up: the Saucer Academy alien, with a full face rig, eyes that aim and springy antennae.",
+      "tags": [
+        "JavaScript",
+        "three.js",
+        "3D",
+        "Character rigging",
+        "WebGL"
+      ],
+      "alt": "AvioWeave People: From browser to cockpit. The Saucer Academy alien waving between a pilot and a ground-crew worker.",
+      "links": {
+        "demo": "https://lewismoten.github.io/avioweave-people/",
+        "source": "https://github.com/lewismoten/avioweave-people"
+      },
+      "role": "Author. Part of AvioWeave, my family of open-source libraries that connect flight simulator hardware to web browsers.",
+      "problem": "My aircraft models and flight lessons needed someone in the seat, and I wanted characters anyone could drop into their own three.js games without licensing a stock rig.",
+      "built": "An MIT library of plain JavaScript modules with no build step; three.js is the only dependency. Release 0.1.1 ships the Saucer Academy alien: a chibi pilot rigged with VRM 1.0 humanoid bone names, 69 face shapes covering the 52 common face-tracking shapes plus speech and expressions, eyes that aim at a point, spring antennae, eight hand-keyed clips, outfit pieces as separate meshes, runtime colors and three levels of detail. It flies the saucer in AvioWeave Hangar and in Ground School's bonus saucer courses. A human pilot and ground-crew worker are in progress for 0.2.0.",
+      "hard": "A cartoon face has to stay clean in every pose. Scripted checks prove the eyes turn as one rigid ball, the lids never dip into the eyeball, and the cuffs and tongue never pass through the skin in any clip. The antennae lag, overshoot and settle on their own, with left and right tuned differently so they never move as a mirrored pair.",
+      "results": "Released as v0.1.1 with a live demo of every clip, face shape and color, and it already pilots the saucer in two other AvioWeave projects."
+    },
+    {
       "slug": "avioweave-liveries",
       "title": "AvioWeave Liveries",
       "subtitle": "A paint factory of recolorable aircraft designs for five vehicle types",
